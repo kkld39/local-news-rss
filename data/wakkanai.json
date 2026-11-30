@@ -1,5 +1,45 @@
 [
   {
+    "id": "b001e7f027a152180a757696ea4b94f9a5cbf46a4b7d587f3c38a209651fccf1",
+    "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcThadkZmeHY3YlEwM2ZueWNyaFN5ZlZINW5HdEZ3bjRaVnlPYnNETkhYZ3lDNS1aTnk1OE5teFVaNjU1QzJrSk5OeGwtS215QnFfRg?oc=5",
+    "url": "https://www.ryutsuu.biz/store/s113078.html",
+    "title": "コープさっぽろ／北海道稚内市に「わっかないユアーズ店」12月3日オープン - 流通ニュース",
+    "source": "流通ニュース",
+    "published": "2026-11-30T06:11:00+00:00",
+    "description": "コープさっぽろ／北海道稚内市に「わっかないユアーズ店」12月3日オープン 流通ニュース",
+    "image": "https://www.ryutsuu.biz/main/images/2026/11/20261130cs-e1796018669395.jpg"
+  },
+  {
+    "id": "a92ad79c3317d936c79d9c2a486dd6168c270f07f5ed8c4341e0f781a629a7ec",
+    "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fV2tNZVNTelBUdFBDZlNBTE9xWmNwZkxSY2QzWExhSkx5SjZNcWRYUERfcU5NdEtMQ3N5SkRKdkxNLXNOWEF4TnllV0RUeDFQN2cyLWpLYkY2YUZhSDFudjhRQ2k?oc=5",
+    "url": "https://www.hokkaido-np.co.jp/article/1417530/?ref=top",
+    "title": "豊富町で風力発電の問題考える集会 「宗谷管内で580基の計画」 健康面などの問題指摘 - 北海道新聞デジタル",
+    "source": "北海道新聞デジタル",
+    "published": "2026-11-30T03:52:09+00:00",
+    "description": "豊富町で風力発電の問題考える集会 「宗谷管内で580基の計画」 健康面などの問題指摘 北海道新聞デジタル",
+    "image": "https://static.hokkaido-np.co.jp/image/article/size1/f/3/e/7/f3e7047c8999535243a6576c84301912_1.webp?20261130171647"
+  },
+  {
+    "id": "44f4a11110fc2b77d66839f041020f7b082104462b21cf029711479492f673aa",
+    "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wQnFrb3pYcFQ2LW9kMEM3RVA5NG50TnI2XzlCMG1IeFdsTjhQNjJtcEM2NHZiN01VYjY2QmdOMjFzYkxMYVJ0ejVRUQ?oc=5",
+    "url": "https://www.47news.jp/15307602.html",
+    "title": "豊富町で風力発電の問題考える集会 「宗谷管内で580基の計画」 健康面などの問題指摘 - 47NEWS",
+    "source": "47NEWS",
+    "published": "2026-11-30T03:52:09+00:00",
+    "description": "豊富町で風力発電の問題考える集会 「宗谷管内で580基の計画」 健康面などの問題指摘 47NEWS",
+    "image": "https://img.cf.47news.jp/public/photo/f787b9a08f1b5fb553ab12fbdbc1b1ed/photo.jpg"
+  },
+  {
+    "id": "19db4a4641546fdf7645ce0502e245621a4de5d19c91c82573d36d21aa077fa5",
+    "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DcHVGdktsekJULXk1RHhYaktSaEg2cXRVRllrSklxWDJ3S1hXMFZqaXBwcExrOERjRDVZSktweGZveVE0TW84bm5ZZ3VYdGl0czhzZHlR?oc=5",
+    "url": "https://wakkanaipress.com/2026/11/30/26058/",
+    "title": "サンタなどに変身し記念撮影 宗谷ふれあい公園でＸマスイベント - 稚内プレス社",
+    "source": "稚内プレス社",
+    "published": "2026-11-30T03:20:07+00:00",
+    "description": "サンタなどに変身し記念撮影 宗谷ふれあい公園でＸマスイベント 稚内プレス社",
+    "image": null
+  },
+  {
     "id": "952376b0d07858e60218fee9868b3879564a60c552a1119ab397639fcb619abb",
     "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRbHl5YWtlMmVob1VPbGpPd3huaUx4aS1sT2wwZlpTSzczQUFnMkFfYXRmNWpKQlIwazFBdU9wa3pvaEtpSlRyWnFrSng3UQ?oc=5",
     "url": "https://www.fnn.jp/articles/-/1161699",
@@ -51,7 +91,7 @@
   },
   {
     "id": "af6dcf4d3decfc8d0b4f61a26b28ba98d1b4d9129cfd81513c92421554054b70",
-    "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UbExudFBuOV8wZjJjQ0otYXk1OVZJOGV6Wk9Zcm5sMFhFaDFaMlpUeTU3RlNpb05uRklMYTVFNmZtYWJQQm4yU3JKcVlab1Y2eExmTXRUTXRRdDdiLUY1Qk13elB0Qjg?oc=5",
+    "google_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rVnhtTDczWm9kczF4cUhTUlA2d1Ntd2Nsb2YxaEhtMTBwTjBaUGVoM0JVTXN0dzQtUVVoQ1FrTlJXa2p5eW9BRmdGZmUwMWRObXFZeGd2T0t0cXZLVHJJckgwZEpCLXo2OVE?oc=5",
     "url": "https://readyfor.jp/projects/178012/announcements/455120",
     "title": "宗谷本線と石北本線 黄線区問題 地域の違い - クラウドファンディング - READYFOR",
     "source": "クラウドファンディング - READYFOR",
@@ -1458,45 +1498,5 @@
     "published": "2026-11-09T06:53:00+00:00",
     "description": "宗谷岬沖ダイバー9人一時不明…未検査で船舶航行か　東京のダイビングツアー会社と代表を書類送検　北海道稚内市 ｄメニューニュース",
     "image": "https://img.topics.smt.news.goo.ne.jp/picture/hbc/m_hbc-3072107.jpg"
-  },
-  {
-    "id": "27d037450ed07f2ccaffde6b6e20b492bbc941ab85914864fa630393c58edd65",
-    "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15YURpVGJYTVFNbTJIMVFGYjRzamN0RkVRS3l4MkpubnNoMTJ4eXhqeExCOUVPTVBtRnJBZzNuZXRGdkpVcGZwa0hHWnF3MGw3aE5VN1hKV0lMMmhoWE1Ud3FuMEhvMVRTVmFfU2RB?oc=5",
-    "url": "http://www.excite.co.jp/news/article/uhb_1492372751742779467/",
-    "title": "“赤字約31億円”の黄色線区JR宗谷線の改善方策を議論～国・北海道・地元・JRが協議スタート…名寄―稚内間1キロあたり1日の平均利用者数276人『1987年度に比べて6割以上減少』〈北海道名寄市〉 - Excite エキサイト",
-    "source": "Excite エキサイト",
-    "published": "2026-11-09T03:56:00+00:00",
-    "description": "“赤字約31億円”の黄色線区JR宗谷線の改善方策を議論～国・北海道・地元・JRが協議スタート…名寄―稚内間1キロあたり1日の平均利用者数276人『1987年度に比べて6割以上減少』〈北海道名寄市〉 Excite エキサイト",
-    "image": null
-  },
-  {
-    "id": "7fcc98c765890721a684713c2070f29e8d2c61323508d33f1f6eab9eaf40d870",
-    "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12STI3LXk3Sk5KWVltS1dGZUt0TUp3V3Z3UFdDZkl1SE90cHkzRlNmYllIVVZaaTBiMGhEcmFiNS03VUtlOUhpaHg3QlM4a0pNMHpHWjg5Y1NqeTZJbklrb2w2Si1JTDdUZVgtZElBQXJoUk9zbTdLME82U0RFS0U?oc=5",
-    "url": "https://news.yahoo.co.jp/articles/53fab28c11ef58fd9d7dca503906a7d96478dbb9",
-    "title": "“赤字約31億円”の黄色線区JR宗谷線の改善方策を議論～国・北海道・地元・JRが協議スタート…名寄―稚内間1キロあたり1日の平均利用者数276人『1987年度に比べて6割以上減少』〈北海道名寄市〉 - Yahoo!ニュース",
-    "source": "Yahoo!ニュース",
-    "published": "2026-11-09T03:26:02+00:00",
-    "description": "“赤字約31億円”の黄色線区JR宗谷線の改善方策を議論～国・北海道・地元・JRが協議スタート…名寄―稚内間1キロあたり1日の平均利用者数276人『1987年度に比べて6割以上減少』〈北海道名寄市〉 Yahoo!ニュース",
-    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261109-90063466-hokkaibunv-000-1-thumb.jpg?exp=10800"
-  },
-  {
-    "id": "e286638ea3beb2b96b5afbb3bb7ce0cf4286656edda68d4c60501634dffbecde",
-    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VYmlqMzIxNTVJVzktbkJObk8wcTJYd29qbWNhWnhRdjZhRnh3WDdyU0VTaFpvWGREdGswN1BPNk5oX3c3VmNyTm8xWUNNNnhKTnFWemR2SGJldw?oc=5",
-    "url": "https://www.hokkaido-np.co.jp/article/1404802/",
-    "title": "JR宗谷線あり方議論、名寄でWG初会合 自治体、通院の足の重要性訴える - 北海道新聞デジタル",
-    "source": "北海道新聞デジタル",
-    "published": "2026-11-09T02:47:36+00:00",
-    "description": "JR宗谷線あり方議論、名寄でWG初会合 自治体、通院の足の重要性訴える 北海道新聞デジタル",
-    "image": "https://static.hokkaido-np.co.jp/image/article/size1/8/4/b/c/84bc5c018c97f7f80e956c1b3aff32e6_1.webp?20261109152732"
-  },
-  {
-    "id": "8fb0fd812c4ddec0460211c944560ff6adea55e2a14c7ab1a4b654ba0a57d201",
-    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOcy1SUFd1VUtyNUlaMzBidWZ1X3ozc3Jja3pnSEJYS3F5bjk0cUxjMWJSSDUzVUhudmpucGZubUYzczI2MDNSY3MyWnA1Zw?oc=5",
-    "url": "https://www.fnn.jp/articles/-/1148370",
-    "title": "【北海道(宗谷地方)】11/9の天気予報 - FNNプライムオンライン",
-    "source": "FNNプライムオンライン",
-    "published": "2026-11-08T10:30:00+00:00",
-    "description": "【北海道(宗谷地方)】11/9の天気予報 FNNプライムオンライン",
-    "image": "https://fnn.ismcdn.jp/mwimgs/b/1/600/img_b11a1eaac50858497404001559bedbbb109587.jpg"
   }
 ]
