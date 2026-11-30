@@ -1,5 +1,15 @@
 [
   {
+    "id": "952376b0d07858e60218fee9868b3879564a60c552a1119ab397639fcb619abb",
+    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRbHl5YWtlMmVob1VPbGpPd3huaUx4aS1sT2wwZlpTSzczQUFnMkFfYXRmNWpKQlIwazFBdU9wa3pvaEtpSlRyWnFrSng3UQ?oc=5",
+    "url": "https://www.fnn.jp/articles/-/1161699",
+    "title": "【北海道(宗谷地方)】11/30の天気予報 - FNNプライムオンライン",
+    "source": "FNNプライムオンライン",
+    "published": "2026-11-29T20:10:00+00:00",
+    "description": "【北海道(宗谷地方)】11/30の天気予報 FNNプライムオンライン",
+    "image": "https://fnn.ismcdn.jp/mwimgs/7/1/1200/img_71908d3179db39e69db6dec341dc2ae7126238.jpg"
+  },
+  {
     "id": "8571d113a89d02d558f686f1fdc16c76a913223cf5a1852affdd2da842ca62a6",
     "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMb2VWRFdWZ09ESEJBNnFmT3g3dXl5eWpFd1lRaWtqZG5xZklGblRWeDBLUEhsS2puVF9tcEZJUEN6Y2VBclBORHBFbEJqTS1EQTZ2VGtVV056Zw?oc=5",
     "url": "https://www.hokkaido-np.co.jp/article/1417213/",
@@ -260,16 +270,6 @@
     "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
   },
   {
-    "id": "947609600799c0fa149c78d0aad7bc88c3f97689e5e86c43db251b17f5f5f75b",
-    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zdFJVNnNuX0ZFM1pfSjlPaWNMVmpoYlVmX1BUQ284RTlRaUxIbnBiNVIteWg3aXl3V05NUXdrLVU4Tk5xTkNJWmlSWHJFMTBnOXB6dUpvcF83Zw?oc=5",
-    "url": "https://www.hokkaido-np.co.jp/article/1413795/",
-    "title": "全国学力テスト 宗谷管内は全教科で全国・全道下回る 授業外の学習時間少なく - 北海道新聞デジタル",
-    "source": "北海道新聞デジタル",
-    "published": "2026-11-24T04:54:50+00:00",
-    "description": "全国学力テスト 宗谷管内は全教科で全国・全道下回る 授業外の学習時間少なく 北海道新聞デジタル",
-    "image": "https://static.hokkaido-np.co.jp/image/article/size1/9/5/0/6/950624b94bff2e5e5b640b53341fc705_1.webp?20261124150208"
-  },
-  {
     "id": "9c8bedb3cef2dccee4f2ebc4b898caaf26477e1fa033e20d3b8e61a5817e8bb8",
     "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56V3pzdVEzYTBSVkc1Mm0wYVd0NlJiSUFVSjRrR2lEdzJldExTRFhkV0tRenVFNmtPSWQ1b21kUi1aTnZFTnNWMXBwOA?oc=5",
     "url": "https://www.47news.jp/15277739.html",
@@ -278,6 +278,16 @@
     "published": "2026-11-24T04:54:50+00:00",
     "description": "全国学力テスト 宗谷管内は全教科で全国・全道下回る 授業外の学習時間少なく 47NEWS",
     "image": "https://img.cf.47news.jp/public/photo/cb3a2e705d763c18e28a7ca449fd399e/photo.jpg"
+  },
+  {
+    "id": "947609600799c0fa149c78d0aad7bc88c3f97689e5e86c43db251b17f5f5f75b",
+    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zdFJVNnNuX0ZFM1pfSjlPaWNMVmpoYlVmX1BUQ284RTlRaUxIbnBiNVIteWg3aXl3V05NUXdrLVU4Tk5xTkNJWmlSWHJFMTBnOXB6dUpvcF83Zw?oc=5",
+    "url": "https://www.hokkaido-np.co.jp/article/1413795/",
+    "title": "全国学力テスト 宗谷管内は全教科で全国・全道下回る 授業外の学習時間少なく - 北海道新聞デジタル",
+    "source": "北海道新聞デジタル",
+    "published": "2026-11-24T04:54:50+00:00",
+    "description": "全国学力テスト 宗谷管内は全教科で全国・全道下回る 授業外の学習時間少なく 北海道新聞デジタル",
+    "image": "https://static.hokkaido-np.co.jp/image/article/size1/9/5/0/6/950624b94bff2e5e5b640b53341fc705_1.webp?20261124150208"
   },
   {
     "id": "e4063747366d87ec4988791e2c416e247f1912346e09dd9440d17dfff05e1c76",
@@ -1488,15 +1498,5 @@
     "published": "2026-11-08T10:30:00+00:00",
     "description": "【北海道(宗谷地方)】11/9の天気予報 FNNプライムオンライン",
     "image": "https://fnn.ismcdn.jp/mwimgs/b/1/600/img_b11a1eaac50858497404001559bedbbb109587.jpg"
-  },
-  {
-    "id": "96c259ef33be9e22e3a862525d6fd6014f2c28f69631a9c183ce96861bc1b672",
-    "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40M1BPUnRjM0wydk9rbVZVdTQ1RHVZeDRkVUh3dnNPNnkxZHM0clBmTVQ3N1UzUm9zYUNkTzlLQUxZQXF3cnNERzRRRGpUY2NFMEl1MTdZMHhNazFaTmlwUVBueEE0T2M?oc=5",
-    "url": "https://www.kobe-np.co.jp/opinion/202611/0021011828.shtml",
-    "title": "正平調＞宗谷出港70年|オピニオン - 神戸新聞",
-    "source": "神戸新聞",
-    "published": "2026-11-07T20:10:00+00:00",
-    "description": "正平調＞宗谷出港70年|オピニオン 神戸新聞",
-    "image": "https://i.kobe-np.co.jp/opinion/202611/img/a_21011829.jpg"
   }
 ]
