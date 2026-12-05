@@ -1,5 +1,25 @@
 [
   {
+    "id": "a10d9e6de9323df7bf29704d497e4d3f361c0c7e04fe2d95d8091193a6b592d7",
+    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUnIzVE9Lc1Y1c3lUYmhoOUh1VXZjU2Y0dkRrdkRya2VDZ0htYlBTR1BGRlVzZ2d4dmJIemM0U0xoOWVvWmNyTjhKMkpZM3ZaWXpQa1dRekxiQQ?oc=5",
+    "url": "https://www.hokkaido-np.co.jp/article/1421435/",
+    "title": "留萌・宗谷（１２月６日付）おくやみ - 北海道新聞デジタル",
+    "source": "北海道新聞デジタル",
+    "published": "2026-12-05T11:30:00+00:00",
+    "description": "留萌・宗谷（１２月６日付）おくやみ 北海道新聞デジタル",
+    "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
+  },
+  {
+    "id": "01c90944858c856e59d64ef5f8eebf913beda6021be221615d71a9a0d97dbdd0",
+    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wRkJ6QzhUUEc3b3RpendrbU5oZ3JUUlRSYVpCN256MjRvMUFfU2pxUFYya24tNWpSU19kUVhkbWR5S01DTktTYmhaSUZOUQ?oc=5",
+    "url": "https://www.fnn.jp/articles/-/1165699",
+    "title": "【北海道(宗谷地方)】12/6の天気予報 - FNNプライムオンライン",
+    "source": "FNNプライムオンライン",
+    "published": "2026-12-05T10:30:00+00:00",
+    "description": "【北海道(宗谷地方)】12/6の天気予報 FNNプライムオンライン",
+    "image": "https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg"
+  },
+  {
     "id": "b2bd29c945d33c4ee501f99785c60548b93939bdaf64e40b5e6c5773dc724313",
     "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Wmc3U2gxNWNadzlhTDlmcTJYc0JPbFlKbnh4eXhGLWhnbjlMWDFBbndOV0NMNnJWVUJZTnhvQUFMMW5GbUNjRm43LXpmbnFPbzMtRVUyUi1ZNm82aW9lOXEtMUtmZjNoM1N3Wm9zVTVKRlgzU3JOQllRLWFFYWc?oc=5",
     "url": "https://news.yahoo.co.jp/articles/8f35ab7ef74ba01de64a658e260123d4eecafda3",
@@ -11,7 +31,7 @@
   },
   {
     "id": "4ea8e78eb9a87fdc4c20178622d576b40ea3d546264a50ddaeb4d2d2e4ba8cd3",
-    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qVW1iY094cDZhM1hSNjQybEh3Q1VnbTBPYzdIYW1tY0wyZHVVV2w1c3RpNmMtU0tqeWFsS3d0T01QeFZVbFlVSjgyeEF2TVl4RzZxcHB5TjNWQQ?oc=5",
+    "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44MkZtQ2RrWHlQdFVQZDg0cDBFV1RtS09EdVNjbWRzRjBjUlVRd3ZHSl9lVnUxOVQyS3JqZGlFNGI3Zm1uWHFYYnF4VmtoS0s0OWIzdFpBRzBWUXY1ajFWWG93RXJxYmc?oc=5",
     "url": "https://newsdig.tbs.co.jp/articles/hbc/3136476",
     "title": "28歳女性の車が狙われる「車に傷をつけられた」110番、付近を警戒中に再び現れた48歳男を器物損壊容疑で逮捕「間違いありません」北海道稚内市 - TBS NEWS DIG",
     "source": "TBS NEWS DIG",
@@ -85,7 +105,7 @@
     "url": "https://hre-net.com/keizai/ryutu/96310/",
     "title": "最北の街・稚内に「コープさっぽろ」、2026年12月3日「わっかないユアーズ店」オープン - リアルエコノミー",
     "source": "リアルエコノミー",
-    "published": "2026-12-03T22:30:00+00:00",
+    "published": "2026-12-03T22:32:52+00:00",
     "description": "最北の街・稚内に「コープさっぽろ」、2026年12月3日「わっかないユアーズ店」オープン リアルエコノミー",
     "image": "https://hre-net.com/wordpress/wp-content/uploads/2026/12/IMG_1289.jpg"
   },
@@ -148,6 +168,16 @@
     "published": "2026-12-02T19:55:15+00:00",
     "description": "利尻・礼文航路に新造船が登場。「トロリウス宗谷」1月13日就航へ タビリス",
     "image": "https://tabiris.com/wp1/images/2026/12/torollius11.jpg"
+  },
+  {
+    "id": "5fbc4bf777e00a391f715497a5b78a42d371910bc17ec3174113fbd0c717a013",
+    "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FZC1uMkxnRUEyUW1pNzFsUXNuaTYyWXhqdXlzR3hsTUN4VHk0NzRXY0djNW83Qmw4anVEeHBzc3c2VFlJWUFwM1hLSk1USDN4QUs0?oc=5",
+    "url": "https://diamond-rm.net/flash_news/565555/",
+    "title": "コープさっぽろ、北海道稚内市に初出店 「わっかないユアーズ店」を12月3日オープン - ダイヤモンド・チェーンストアオンライン",
+    "source": "ダイヤモンド・チェーンストアオンライン",
+    "published": "2026-12-02T06:36:57+00:00",
+    "description": "コープさっぽろ、北海道稚内市に初出店 「わっかないユアーズ店」を12月3日オープン ダイヤモンド・チェーンストアオンライン",
+    "image": "https://diamond-rm.imgix.net/wp-content/uploads/2026/12/10fc8042e9bb45e2866b29fd26daa3c2.png?auto=format%2Ccompress&ixlib=php-3.3.0"
   },
   {
     "id": "c5b7e347f7c88d9991ac80157dc9d129ae997839dfae39eef884248b05ac05e9",
@@ -1468,35 +1498,5 @@
     "published": "2026-11-11T05:56:00+00:00",
     "description": "【速報】北海道稚内市のプレハブ小屋から出火 激しい炎と煙が上がる UQライフ",
     "image": "https://www.uqwimax.jp/common2/images/ogp.png"
-  },
-  {
-    "id": "6f488ce3562a4f843e50ca79a216b912d7916eb7a0b772ca0987c620f370bb7d",
-    "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QR0tQLVJsXzFYTnM5X2cyTkNTUXlnXzFLVmpDYlRJTDNGZm9oVk9yZUU5Mi10anZLM0FKMFc4NkdOdXJBUGVPUl9IT0llOURCZW1GdUloNExhNUx4V2ZGdjhVMVZ5MUJScUFQVdIBckFVX3lxTE0tNUxnWHF6bW9lQWxqNVR6Mi1OLW1sOWxsSDJaVjdYaGhDZ3duZThTMVRtNXJxR0ZCbkliUXFfRE5zdzI1UWwwcjdIM1VDaU1hcHBUZGRmTHdpU3Z6clN0b1R6NlAzcEc5SHdmeVJBNTBqZw?oc=5",
-    "url": "https://topics.smt.docomo.ne.jp/article/htb/region/htb-39980",
-    "title": "【速報】北海道稚内市の建設会社のプレハブから出火　激しい炎と煙が上がる - ｄメニューニュース",
-    "source": "ｄメニューニュース",
-    "published": "2026-11-11T05:45:00+00:00",
-    "description": "【速報】北海道稚内市の建設会社のプレハブから出火　激しい炎と煙が上がる ｄメニューニュース",
-    "image": "https://img.topics.smt.news.goo.ne.jp/picture/htb/m_htb-39980.jpg"
-  },
-  {
-    "id": "eb7a02f02f959e8d000447212f4efa8c16f4e593651b908ed5379a75f216b92c",
-    "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EQTJ0WlFPUlQwcWR2TU5jOHhOMWdWS3pXUlNoeUduX0g3RHl1a0h6a001Ymo5Rm5aOGNtcmxGMTM5NmhfNFpGaG5tWUhXV19CM2xCeGl6UnptV3hjQ2N1a2NDckg5b0IzNE1UbXZ3?oc=5",
-    "url": "https://www.excite.co.jp/news/article/stv_1493121367630086473/",
-    "title": "【速報】「黒い煙が見える」プレハブ小屋のようなものが燃えているか 消火活動中 北海道稚内市 - Excite エキサイト",
-    "source": "Excite エキサイト",
-    "published": "2026-11-11T05:31:00+00:00",
-    "description": "【速報】「黒い煙が見える」プレハブ小屋のようなものが燃えているか 消火活動中 北海道稚内市 Excite エキサイト",
-    "image": "https://s.eximg.jp/exnews/feed/stv/f8/stv_1493121367630086473/stv_1493121367630086473_1.jpg"
-  },
-  {
-    "id": "acb904cea2bb92536c2417d357ceb0b5fc32543b28ee34f2856c84798a756572",
-    "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16enBqS1hxNzJEQjVVTDE2dXVQNmI5ZEt0VDFHbHF5ck00Z2M1dWNFdG4tcUlXQjBaQkZibndMUWdoMTNqNVN1SVJzNmw2eXdwUXdRY1g2Tld2ZWhqaEk3Qk9ybnN3WmFRMEljYm9Nb2tJSlJUS1FFeUY5QXM1b0k?oc=5",
-    "url": "https://news.yahoo.co.jp/articles/189a6a5935120cd386fe7f12cfbf22f4123dce91",
-    "title": "【速報】「黒い煙が見える」プレハブ小屋のようなものが燃えているか 消火活動中 北海道稚内市 - Yahoo!ニュース",
-    "source": "Yahoo!ニュース",
-    "published": "2026-11-11T05:29:01+00:00",
-    "description": "【速報】「黒い煙が見える」プレハブ小屋のようなものが燃えているか 消火活動中 北海道稚内市 Yahoo!ニュース",
-    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261111-09127187-stv-000-1-view.jpg?exp=10800"
   }
 ]
