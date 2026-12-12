@@ -6,7 +6,17 @@
     <description>稚内の地域ニュース（Google News検索）</description>
     <language>ja</language>
     <atom:link href="https://kkld39.github.io/local-news-rss/feeds/wakkanai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 10:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:30:00 +0000</lastBuildDate>
+    <item>
+      <title>【北海道(宗谷地方)】12/13の天気予報 - FNNプライムオンライン</title>
+      <link>https://www.fnn.jp/articles/-/1170277</link>
+      <pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
+      <guid isPermaLink="false">93616da63d56bfda6ef864d7c5723e43e4f5c128a2a84610d774420e70546562</guid>
+      <source url="https://news.google.com/rss/search?q=%E7%A8%9A%E5%86%85%E5%B8%82+OR+%E5%AE%97%E8%B0%B7&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">FNNプライムオンライン</source>
+      <media:thumbnail url="https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg" />
+      <media:content url="https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;【北海道(宗谷地方)】12/13の天気予報 FNNプライムオンライン&lt;/p&gt;&lt;p&gt;配信元: FNNプライムオンライン&lt;/p&gt;</description>
+    </item>
     <item>
       <title>JR宗谷本線に比布町より並走！廃駅代替交通としての役割も・道北バス名寄線(比布ー名寄)（宙船） - エキスパート - Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/expert/articles/30ab08a6cecb90bcde32793a05a6e697d6b7aae7</link>
@@ -1466,16 +1476,6 @@
       <media:thumbnail url="https://www.nhk.or.jp/hokkaido/info/articles/310/078/01/img/og.jpg" />
       <media:content url="https://www.nhk.or.jp/hokkaido/info/articles/310/078/01/img/og.jpg" medium="image" />
       <description>&lt;p&gt;&lt;img src="https://www.nhk.or.jp/hokkaido/info/articles/310/078/01/img/og.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;ほっとニュース北海道「稚内と利尻・礼文を結んで23年『ボレアース宗谷』最後の航海 NHK ONE配信中11/23まで NHK&lt;/p&gt;&lt;p&gt;配信元: NHK&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>稚内と利尻・礼文を結んで23年「ボレアース宗谷」最後の航海 - NHKニュース</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261116de76535</link>
-      <pubDate>Mon, 16 Nov 2026 09:51:01 +0000</pubDate>
-      <guid isPermaLink="false">6f94917a405d1b770a824d4c949826d64081b797862f8348e183228c2702e043</guid>
-      <source url="https://news.google.com/rss/search?q=%E7%A8%9A%E5%86%85%E5%B8%82+OR+%E5%AE%97%E8%B0%B7&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">NHKニュース</source>
-      <media:thumbnail url="https://imgu.web.nhk/news/u/news/nd/kiji/20261116de76535/20261116de76535_E0000180499_1_l.jpg" />
-      <media:content url="https://imgu.web.nhk/news/u/news/nd/kiji/20261116de76535/20261116de76535_E0000180499_1_l.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://imgu.web.nhk/news/u/news/nd/kiji/20261116de76535/20261116de76535_E0000180499_1_l.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;稚内と利尻・礼文を結んで23年「ボレアース宗谷」最後の航海 NHKニュース&lt;/p&gt;&lt;p&gt;配信元: NHKニュース&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
