@@ -19,7 +19,7 @@ RSS = b'''<rss version="2.0"><channel><title>test</title><link>https://example.c
 
 class Tests(unittest.TestCase):
     def test_config(self):
-        self.assertEqual(len(load_config("locations.yml")), 3)
+        self.assertTrue(load_config("locations.yml"))
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "config.yml"
             for data in ['locations: []', 'locations: [{name: X, slug: ../bad, query: X}]',
@@ -28,7 +28,7 @@ class Tests(unittest.TestCase):
                 with self.assertRaises(ValueError): load_config(p)
 
     def test_xml(self):
-        loc = load_config("locations.yml")[2]
+        loc = load_config("locations.yml")[0]
         root = ET.fromstring(render_feed(loc, [ITEM], "https://user.github.io/repo"))
         self.assertEqual(root.findtext("channel/item/title"), ITEM["title"])
         self.assertEqual(root.find("channel/item/" + "{" + MEDIA + "}thumbnail").get("url"), ITEM["image"])
@@ -86,10 +86,12 @@ class Tests(unittest.TestCase):
             before = {str(p): p.read_bytes() for p in root.rglob('*') if p.is_file()}
             generate(root, 'https://user.github.io/repo', 0, client, NOW + timedelta(hours=1))
             self.assertEqual(before, {str(p): p.read_bytes() for p in root.rglob('*') if p.is_file()})
-            self.assertEqual(len(list((root / 'feeds').glob('*.xml'))), 3)
+            expected = {loc['slug'] for loc in load_config(root / 'locations.yml')}
+            self.assertEqual({p.stem for p in (root / 'feeds').glob('*.xml')}, expected)
             client.fetch.side_effect = TimeoutError()
             with self.assertRaises(RuntimeError): generate(root, '', 0, client, NOW + timedelta(days=31))
-            self.assertEqual(json.loads((root / 'data/tama.json').read_text()), [])
+            for slug in expected:
+                self.assertEqual(json.loads((root / 'data' / f'{slug}.json').read_text(encoding='utf-8')), [])
 
     def test_google_decoder(self):
         client = Mock()
@@ -112,10 +114,12 @@ class Tests(unittest.TestCase):
             client = Mock()
             client.fetch.return_value = ('https://news.google.com/rss', RSS)
             generate(root, '', 0, client, NOW)
-            first = json.loads((root / 'data/tama.json').read_text(encoding='utf-8'))[0]
+            slug = load_config(root / 'locations.yml')[0]['slug']
+            history = root / 'data' / f'{slug}.json'
+            first = json.loads(history.read_text(encoding='utf-8'))[0]
             client.fetch.return_value = ('https://news.google.com/rss', RSS.replace(b'https://example.com/a', b'https://example.com/new'))
             generate(root, '', 0, client, NOW)
-            second = json.loads((root / 'data/tama.json').read_text(encoding='utf-8'))
+            second = json.loads(history.read_text(encoding='utf-8'))
             self.assertEqual(len(second), 1)
             self.assertEqual(first['id'], second[0]['id'])
 

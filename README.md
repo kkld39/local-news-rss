@@ -52,6 +52,24 @@ Pythonコードやworkflowの編集は不要です。
 - 変更がある場合だけ生成物をcommitします。実行日時だけを更新して無駄なcommitを作ることはありません。画像キャッシュのみの変更は保存のためcommitされます。
 - 全地域のGoogle News取得に失敗した実行はエラーにして公開を止め、前回の公開内容を維持します。一部地域のみ失敗した場合は履歴からRSSを生成します。
 
+## Codex Cloudで開発する
+
+開発はCodex Cloud、定期収集と公開はGitHub ActionsとGitHub Pagesが担当します。[仕様書](SPEC.md)と[開発ガイド](AGENTS.md)も参照してください。
+
+1. GitHub連携で対象リポジトリを選び、[Cloud環境](https://developers.openai.com/codex/cloud/environments/)を設定します。作業は最新の `main` から開始します。
+2. Python 3.12を選択し、セットアップスクリプトに次のコマンドを設定します。依存更新時はメンテナンススクリプトにも同じ内容を設定するか、キャッシュをリセットします。
+
+```sh
+python -c "import sys; assert sys.version_info[:2] == (3, 12)"
+python -m pip install -r requirements.txt
+python -m pip check
+```
+
+3. リポジトリ直下で `python -m unittest discover -s tests -v` を実行します。テストに外部通信、APIキー、個人用トークンは不要です。エージェントのインターネット接続はオフで構いません。
+4. 変更をブランチでレビューし、生成物が混ざっていないことを確認してからPRを作成します。公開を伴う実取得はマージ後のActionsで確認します。
+
+Cloudの外向き通信はプロキシを経由します。収集処理は検証済みIPへの直接接続を使うため、Cloud内での実取得に失敗する場合があります。接続先検証やTLS検証を無効にしないでください。
+
 ## 手動実行・ローカル開発
 
 GitHub上では **Actions → Update local news RSS → Run workflow** を使用します。定期実行は既定ブランチが対象です。手動実行も既定ブランチを選んでください。
@@ -64,7 +82,7 @@ python -m venv .venv
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python -m newsrss.generate --base-url https://<username>.github.io/<repository>
+python -m newsrss.generate
 ```
 
 `--max-enrich 9` で実取得検証時の画像取得件数を抑えられます。テストはmockを使うためネット接続不要です。

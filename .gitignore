@@ -2,3 +2,7 @@ __pycache__/
 .venv/
 site/
 *.pyc
+.env
+.env.*
+*.pem
+*.key
