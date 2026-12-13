@@ -1,13 +1,23 @@
 [
   {
     "id": "93616da63d56bfda6ef864d7c5723e43e4f5c128a2a84610d774420e70546562",
-    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JSXM0S1cyNGhpcGtrOE9DVmZ1QzdRaHBmTkZZTXR5WFNTTW9CWUhBYklXc3NNUHRSaC0xMko1dGE2WkZtLVIwdFZIQzExUQ?oc=5",
+    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZdUIzdFpMc2xMV1k5RVNSQnd2TnFRX1hBTUNTdTFxYlFiSUV4WU4xNzJrZnNCa2N2b1lFUGhfV3hyeTZ1RUYxQnlneTNUQQ?oc=5",
     "url": "https://www.fnn.jp/articles/-/1170277",
     "title": "【北海道(宗谷地方)】12/13の天気予報 - FNNプライムオンライン",
     "source": "FNNプライムオンライン",
-    "published": "2026-12-12T10:30:00+00:00",
+    "published": "2026-12-12T20:10:00+00:00",
     "description": "【北海道(宗谷地方)】12/13の天気予報 FNNプライムオンライン",
     "image": "https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg"
+  },
+  {
+    "id": "2e38b3e69c6790c7dff40c4737bb810c7baf8638d66cc66471d9426b57faf6c2",
+    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBMG1uZ182cGQ0WGtEeFNSOW9MUTFMR3Q5MVpzcVJSQ0dYdm5nVkZuR0V4UzFUZ2s1LUNMVE5pU1dudU1EMEdQaFdESlFsSHZ1UWJsWGszVDNkQQ?oc=5",
+    "url": "https://www.hokkaido-np.co.jp/article/1425869/",
+    "title": "留萌・宗谷（１２月１３日付）おくやみ - 北海道新聞デジタル",
+    "source": "北海道新聞デジタル",
+    "published": "2026-12-12T11:30:00+00:00",
+    "description": "留萌・宗谷（１２月１３日付）おくやみ 北海道新聞デジタル",
+    "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
   },
   {
     "id": "50ad655068fd14afc2444475e997b3f27be408952fe18292c8074d00cb526983",
@@ -18,6 +28,16 @@
     "published": "2026-12-12T10:01:23+00:00",
     "description": "JR宗谷本線に比布町より並走！廃駅代替交通としての役割も・道北バス名寄線(比布ー名寄)（宙船） - エキスパート Yahoo!ニュース",
     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/sorafune/02737829/title-1796106816724.jpeg?exp=10800"
+  },
+  {
+    "id": "495aa0bbc46e974c08f97ca09eb4641f130dfcdbc38da1e46da5bd6f4bca9ac4",
+    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Yb1U0Z21NaGxLeXBVdjl4T3FfekFkM3pEN3J2MFB0UGxZd0xRLWJ6UTJaUmgwLWppSUZzajk3dC1CdXhIMU9LTXREdW4xWG93WkpQUE5KRXZrZw?oc=5",
+    "url": "https://www.sanyonews.jp/article/2015189?kw=/",
+    "title": "クマ衝突の宗谷線４日に運転再開 ＪＲ北海道 - 山陽新聞",
+    "source": "山陽新聞",
+    "published": "2026-12-12T02:32:40+00:00",
+    "description": "クマ衝突の宗谷線４日に運転再開 ＪＲ北海道 山陽新聞",
+    "image": "https://static.sanyonews.jp/image/article/size1/f/b/7/4/fb742c667c3749a1590d07767e27a820_1.jpg"
   },
   {
     "id": "0e952131c027f9725f5f5fcd8fa113d51ff6cf5c36d18e35e9e1f433dc86ee29",
@@ -50,16 +70,6 @@
     "image": "https://embed.pixiv.net/artwork.php?illust_id=153126194&mdate=1797011152"
   },
   {
-    "id": "495aa0bbc46e974c08f97ca09eb4641f130dfcdbc38da1e46da5bd6f4bca9ac4",
-    "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rMGpyZ25iQjVuTXp1eVYyQ1EyNEdFZUU4RS1KM3FiaGotY0IxSWFXT19UWHNJWDRvZFRmNUN6X3k4WnY5RzhIbElHeU1QeVJOVXo4N0FUSkFhNmoxNUloWnFGOVBSYUZrMG9hR0NaTQ?oc=5",
-    "url": "https://www.sanyonews.jp/article/2015189?kw=/",
-    "title": "クマ衝突の宗谷線４日に運転再開 ＪＲ北海道 - 山陽新聞",
-    "source": "山陽新聞",
-    "published": "2026-12-11T00:01:27+00:00",
-    "description": "クマ衝突の宗谷線４日に運転再開 ＪＲ北海道 山陽新聞",
-    "image": "https://static.sanyonews.jp/image/article/size1/f/b/7/4/fb742c667c3749a1590d07767e27a820_1.jpg"
-  },
-  {
     "id": "9320e12ca996b8960973974770bfccbcd0bb03647865a8ca59b5920ce1df11d5",
     "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UblFQcEVOUlRrWHFrQ25VcGEtRndsa1NCY1VLSnV3QmJsbFl0SlRoYUdwZUx1MDRFVFAxQlZmMUk2NGljajI2Z2x4Q3Vsdw?oc=5",
     "url": "https://www.fnn.jp/articles/-/1168950",
@@ -70,16 +80,6 @@
     "image": "https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg"
   },
   {
-    "id": "0dedbb04b3c8f1234530cbd65d0e67b0c834bc28a88bce476ba9bf978267dc1f",
-    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Kd0Fka3pkSGh2VVF2YUJVdmhuc1lVcXdCeWtQaFJwWEtTSzhIeFp1cmVLcFJPSzRWLThkUVk2UDBUUTdDTjVIMXREY3NheHFrRkZlUlVaT1JsZw?oc=5",
-    "url": "https://www.hokkaido-np.co.jp/article/1424717/",
-    "title": "手話言語条例案を可決 稚内市議会、宗谷管内で初 - 北海道新聞デジタル",
-    "source": "北海道新聞デジタル",
-    "published": "2026-12-10T20:00:00+00:00",
-    "description": "手話言語条例案を可決 稚内市議会、宗谷管内で初 北海道新聞デジタル",
-    "image": "https://static.hokkaido-np.co.jp/image/ogp/category/1200x630/3/a0eb024957f191a01e2251a1c2a421af.jpg?20261211122826"
-  },
-  {
     "id": "01741fcd42ea09581a028b4ee4fb915267f36a4e8b28da91d9f78d55f707f47b",
     "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11bVJsRlJXMWpiRXdyZ203Mnd3eGU2bm1VblBjVEsxdEFsQTlUS0UzU3B3ZWN3aDhUS013RzFyY2ZHWDhxRzh5SVBCYXR2dE55bWJfR1hPaXZUUQ?oc=5",
     "url": "https://www.hokkaido-np.co.jp/article/1424871",
@@ -88,6 +88,16 @@
     "published": "2026-12-10T20:00:00+00:00",
     "description": "秋サケ不漁「こんな経験初めて」 宗谷・留萌管内漁獲6～7割減 平成以降最低 漁の持続や消費者離れ危惧 北海道新聞デジタル",
     "image": "https://static.hokkaido-np.co.jp/image/article/size1/9/8/6/d/986d9769a53ee73c07362d22d82d0ab7_1.webp?20261211122831"
+  },
+  {
+    "id": "0dedbb04b3c8f1234530cbd65d0e67b0c834bc28a88bce476ba9bf978267dc1f",
+    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Kd0Fka3pkSGh2VVF2YUJVdmhuc1lVcXdCeWtQaFJwWEtTSzhIeFp1cmVLcFJPSzRWLThkUVk2UDBUUTdDTjVIMXREY3NheHFrRkZlUlVaT1JsZw?oc=5",
+    "url": "https://www.hokkaido-np.co.jp/article/1424717/",
+    "title": "手話言語条例案を可決 稚内市議会、宗谷管内で初 - 北海道新聞デジタル",
+    "source": "北海道新聞デジタル",
+    "published": "2026-12-10T20:00:00+00:00",
+    "description": "手話言語条例案を可決 稚内市議会、宗谷管内で初 北海道新聞デジタル",
+    "image": "https://static.hokkaido-np.co.jp/image/ogp/category/1200x630/3/a0eb024957f191a01e2251a1c2a421af.jpg?20261211122826"
   },
   {
     "id": "0b4be105307d57f301476bd588f48312492850be80a2bc69b218507351bea1f4",
@@ -310,16 +320,6 @@
     "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
   },
   {
-    "id": "25849834febefbb34c68634e43a9be35406d52b7cbf805052a7b17556a4c05ed",
-    "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZkdDeXdXY0xhQnIxczRfSnlPNkwtUW95eVhzR3p5YmFmdlJCUXBYcDI4b25HbzR5MTRsOGJPYXlLSFVzVzVTc2prbElGT21NenlIWEpYdGI1QnZIRGpSWXdLSjU0dXAydXZ1OTVOZ0E4N1FfYjU2RWRKR3BLUk0?oc=5",
-    "url": "https://news.ntv.co.jp/category/society/st0a35a5911e4945b281e5520f7d5d1708",
-    "title": "「年内にオープンできたら」 スキー場でリフトを取り付け 49台を12メートル間隔で配置 北海道稚内市（2026年12月7日掲載） - 日テレNEWS NNN",
-    "source": "日テレNEWS NNN",
-    "published": "2026-12-07T08:22:00+00:00",
-    "description": "「年内にオープンできたら」 スキー場でリフトを取り付け 49台を12メートル間隔で配置 北海道稚内市（2026年12月7日掲載） 日テレNEWS NNN",
-    "image": "https://image.gallery.play.jp/stv-news/articles/20142c3fbb534493a072d97ae29455f0/774f536d-d21e-4cb1-9edd-52242f2bec5f.jpg?w=1200"
-  },
-  {
     "id": "c0dff614ea68331536d80ef17cc01a3ff4d5bc27babbb4b1585a6f5ca1e98a7c",
     "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmNIQTVYZUtDOHFUalN1a1N1MFYyU0s2Xzk4MEFaTHE5elJPcUYzUFpqbEQ3VVNIZHFFNjhBbHFOdnhDOVFzTG1nRFNBQzBSemhaSXo5LXd3QndCNTBKc0hwVTBDemdJQ1NfSDhGckU4dEtqNjdLbzRqZUUxM0Z1S01iZ2VIYkE?oc=5",
     "url": "https://news.ntv.co.jp/n/stv/category/society/st0a35a5911e4945b281e5520f7d5d1708",
@@ -327,6 +327,16 @@
     "source": "日テレNEWS NNN",
     "published": "2026-12-07T08:22:00+00:00",
     "description": "「年内にオープンできたら」 スキー場でリフトを取り付け 49台を12メートル間隔で配置 北海道稚内市 日テレNEWS NNN",
+    "image": "https://image.gallery.play.jp/stv-news/articles/20142c3fbb534493a072d97ae29455f0/774f536d-d21e-4cb1-9edd-52242f2bec5f.jpg?w=1200"
+  },
+  {
+    "id": "25849834febefbb34c68634e43a9be35406d52b7cbf805052a7b17556a4c05ed",
+    "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZkdDeXdXY0xhQnIxczRfSnlPNkwtUW95eVhzR3p5YmFmdlJCUXBYcDI4b25HbzR5MTRsOGJPYXlLSFVzVzVTc2prbElGT21NenlIWEpYdGI1QnZIRGpSWXdLSjU0dXAydXZ1OTVOZ0E4N1FfYjU2RWRKR3BLUk0?oc=5",
+    "url": "https://news.ntv.co.jp/category/society/st0a35a5911e4945b281e5520f7d5d1708",
+    "title": "「年内にオープンできたら」 スキー場でリフトを取り付け 49台を12メートル間隔で配置 北海道稚内市（2026年12月7日掲載） - 日テレNEWS NNN",
+    "source": "日テレNEWS NNN",
+    "published": "2026-12-07T08:22:00+00:00",
+    "description": "「年内にオープンできたら」 スキー場でリフトを取り付け 49台を12メートル間隔で配置 北海道稚内市（2026年12月7日掲載） 日テレNEWS NNN",
     "image": "https://image.gallery.play.jp/stv-news/articles/20142c3fbb534493a072d97ae29455f0/774f536d-d21e-4cb1-9edd-52242f2bec5f.jpg?w=1200"
   },
   {
@@ -790,6 +800,26 @@
     "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
   },
   {
+    "id": "0953b5572e884c05e4c497bd9304a0b9ef6955f86d03db4d08ca45647980d9e2",
+    "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LMi16NGVIclBZejRIYzhzaDMxOWpqcTh1WVY0MHZHSDZWZk0xNmFiWlZGX3BqRS00ZjR6VG8zWno2LWJHRGZuVVFBbHNwLXFLOExBWkxkS1owWGR4emlN?oc=5",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3072230",
+    "title": "単独で維持困難「黄色線区」JR宗谷線、国や道が主導し改善策を協議 2025年度約31億円の赤字、約180キロ広大な区間の安全確保も課題 - TBS NEWS DIG",
+    "source": "TBS NEWS DIG",
+    "published": "2026-11-30T08:00:00+00:00",
+    "description": "単独で維持困難「黄色線区」JR宗谷線、国や道が主導し改善策を協議 2025年度約31億円の赤字、約180キロ広大な区間の安全確保も課題 TBS NEWS DIG",
+    "image": "https://newsdig.ismcdn.jp/mwimgs/8/0/1200w/img_80fcaab9b1a6db6d168479a635d36a68462099.jpg"
+  },
+  {
+    "id": "b001e7f027a152180a757696ea4b94f9a5cbf46a4b7d587f3c38a209651fccf1",
+    "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcThadkZmeHY3YlEwM2ZueWNyaFN5ZlZINW5HdEZ3bjRaVnlPYnNETkhYZ3lDNS1aTnk1OE5teFVaNjU1QzJrSk5OeGwtS215QnFfRg?oc=5",
+    "url": "https://www.ryutsuu.biz/store/s113078.html",
+    "title": "コープさっぽろ／北海道稚内市に「わっかないユアーズ店」12月3日オープン - 流通ニュース",
+    "source": "流通ニュース",
+    "published": "2026-11-30T08:00:00+00:00",
+    "description": "コープさっぽろ／北海道稚内市に「わっかないユアーズ店」12月3日オープン 流通ニュース",
+    "image": "https://www.ryutsuu.biz/main/images/2026/11/20261130cs-e1796018669395.jpg"
+  },
+  {
     "id": "a72c1ec36048ca477dc253e01a12a6f15e4cf825b81923dfd1471b14018cf828",
     "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TblVCVW5kUXhza2xCX3A2ZnNoeDRmNE0xMEZNbmpPekJhQnR6RkFmRTFGUW93Y0N0cVU2SE9uUjhOWHR6a05SdW4tY3BrLWVtVHJiTlJ5UQ?oc=5",
     "url": "https://www.uhb.jp/news/single.html?id=63964",
@@ -808,26 +838,6 @@
     "published": "2026-11-30T07:00:01+00:00",
     "description": "「夫婦げんかで妻が…」80代妻を押して転倒させる…妻は右太ももの骨を折る大ケガ_逮捕の78歳夫は容疑認める〈北海道稚内市〉 Yahoo!ニュース",
     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-90063964-hokkaibunv-000-1-view.jpg?exp=10800"
-  },
-  {
-    "id": "0953b5572e884c05e4c497bd9304a0b9ef6955f86d03db4d08ca45647980d9e2",
-    "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LMi16NGVIclBZejRIYzhzaDMxOWpqcTh1WVY0MHZHSDZWZk0xNmFiWlZGX3BqRS00ZjR6VG8zWno2LWJHRGZuVVFBbHNwLXFLOExBWkxkS1owWGR4emlN?oc=5",
-    "url": "https://newsdig.tbs.co.jp/articles/-/3072230",
-    "title": "単独で維持困難「黄色線区」JR宗谷線、国や道が主導し改善策を協議 2025年度約31億円の赤字、約180キロ広大な区間の安全確保も課題 - TBS NEWS DIG",
-    "source": "TBS NEWS DIG",
-    "published": "2026-11-30T06:35:00+00:00",
-    "description": "単独で維持困難「黄色線区」JR宗谷線、国や道が主導し改善策を協議 2025年度約31億円の赤字、約180キロ広大な区間の安全確保も課題 TBS NEWS DIG",
-    "image": "https://newsdig.ismcdn.jp/mwimgs/8/0/1200w/img_80fcaab9b1a6db6d168479a635d36a68462099.jpg"
-  },
-  {
-    "id": "b001e7f027a152180a757696ea4b94f9a5cbf46a4b7d587f3c38a209651fccf1",
-    "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcThadkZmeHY3YlEwM2ZueWNyaFN5ZlZINW5HdEZ3bjRaVnlPYnNETkhYZ3lDNS1aTnk1OE5teFVaNjU1QzJrSk5OeGwtS215QnFfRg?oc=5",
-    "url": "https://www.ryutsuu.biz/store/s113078.html",
-    "title": "コープさっぽろ／北海道稚内市に「わっかないユアーズ店」12月3日オープン - 流通ニュース",
-    "source": "流通ニュース",
-    "published": "2026-11-30T06:11:00+00:00",
-    "description": "コープさっぽろ／北海道稚内市に「わっかないユアーズ店」12月3日オープン 流通ニュース",
-    "image": "https://www.ryutsuu.biz/main/images/2026/11/20261130cs-e1796018669395.jpg"
   },
   {
     "id": "44f4a11110fc2b77d66839f041020f7b082104462b21cf029711479492f673aa",
@@ -1100,6 +1110,16 @@
     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/tetsudonoruzo/02773712/title-1795582430615.jpeg?exp=10800"
   },
   {
+    "id": "e44f7b6de32d795f8bd29e641a102192052fba209dd031ef60f1863ead4923ec",
+    "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEo5TDJHUmVPbGJyTXNJcHRsSXRlN3pyMHlyTnBIN1BzN1cyVGVTYnY2d3M4dU1USkFjTTlSd0Z6ODRUNjlpYWgwTXJleWNsSFM4VmZn?oc=5",
+    "url": "https://wakkanaipress.com/2026/11/25/25979/",
+    "title": "生活の心配事など聞く 稚内市 独居高齢者見守り活動 - 稚内プレス社",
+    "source": "稚内プレス社",
+    "published": "2026-11-25T08:00:00+00:00",
+    "description": "生活の心配事など聞く 稚内市 独居高齢者見守り活動 稚内プレス社",
+    "image": null
+  },
+  {
     "id": "dde5ae1017ed1d04e55d468e8d150ac28e2d19655acbab163ac7ea97ae51d54d",
     "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2VIVTNucmhWT2Z6SE8wS3ZneUNNRUJWNkRPWXJBb01kYzNVcnVjbG9rX3RvRXVjdzA1S0JEakhNMHY4WWg0bk4wS2cwY3hVMkFuTFM5dWhxc2dMNFBOeUxXWTFKMjhKLVpTR1BwVEZrOUw0VE1JNXQwVndiVmdNcUVySUptRGFz?oc=5",
     "url": "https://news.yahoo.co.jp/expert/articles/b5377f51b5d34bb11e236eecbf36125a8d26ca8c",
@@ -1108,16 +1128,6 @@
     "published": "2026-11-25T08:00:00+00:00",
     "description": "「日本最北の木造駅舎」は跡形もなく…廃止されたJR宗谷本線・抜海駅の光景（鉄道乗蔵） - エキスパート Yahoo!ニュース",
     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/tetsudonoruzo/02774138/title-1795590626463.jpeg?exp=10800"
-  },
-  {
-    "id": "e44f7b6de32d795f8bd29e641a102192052fba209dd031ef60f1863ead4923ec",
-    "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSEo5TDJHUmVPbGJyTXNJcHRsSXRlN3pyMHlyTnBIN1BzN1cyVGVTYnY2d3M4dU1USkFjTTlSd0Z6ODRUNjlpYWgwTXJleWNsSFM4VmZn?oc=5",
-    "url": "https://wakkanaipress.com/2026/11/25/25979/",
-    "title": "生活の心配事など聞く 稚内市 独居高齢者見守り活動 - 稚内プレス社",
-    "source": "稚内プレス社",
-    "published": "2026-11-25T04:16:52+00:00",
-    "description": "生活の心配事など聞く 稚内市 独居高齢者見守り活動 稚内プレス社",
-    "image": null
   },
   {
     "id": "c7dcf1fc0779c2ed47bcb71c9fda0d1c1e7052b739673d3d588c5223528f1c55",
@@ -1488,15 +1498,5 @@
     "published": "2026-11-16T11:30:00+00:00",
     "description": "留萌・宗谷（１１月１７日付）おくやみ 北海道新聞デジタル",
     "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
-  },
-  {
-    "id": "ed85321904d5e1641d666feadfe7c0ed9d05eee024cda73a9d0b15f331d1b3f3",
-    "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIRU1UVUZIV0VOSEtWWkRjUER4VENTQVpmdmxWR0xlelFsTV90eGpfTFAzbFFvQXlZa04yekJyWVNyekZsWHhmYUJIOVhhLUpnTzNmdUdwaEVqb1IxYkFmckRtclBBUms?oc=5",
-    "url": "https://www.nhk.or.jp/hokkaido/info/articles/310/078/01/",
-    "title": "ほっとニュース北海道「稚内と利尻・礼文を結んで23年『ボレアース宗谷』最後の航海 NHK ONE配信中11/23まで - NHK",
-    "source": "NHK",
-    "published": "2026-11-16T11:27:20+00:00",
-    "description": "ほっとニュース北海道「稚内と利尻・礼文を結んで23年『ボレアース宗谷』最後の航海 NHK ONE配信中11/23まで NHK",
-    "image": "https://www.nhk.or.jp/hokkaido/info/articles/310/078/01/img/og.jpg"
   }
 ]
