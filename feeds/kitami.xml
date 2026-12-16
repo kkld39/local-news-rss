@@ -6,7 +6,17 @@
     <description>北見の地域ニュース（Google News検索）</description>
     <language>ja</language>
     <atom:link href="https://kkld39.github.io/local-news-rss/feeds/kitami.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 08:12:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <item>
+      <title>オホブラ 新たに7商品 推進委認証 北見で試食会 - 北海道新聞デジタル</title>
+      <link>https://www.hokkaido-np.co.jp/article/1428099/</link>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">991ebf019d5d69c5e1a1960050416e23edf9bda1f270691219e1c232476e1fc8</guid>
+      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">北海道新聞デジタル</source>
+      <media:thumbnail url="https://static.hokkaido-np.co.jp/image/article/size1/5/f/b/a/5fba2d8ebd3bd70cc1ffa6dec3220c80_1.webp?20261217064423" />
+      <media:content url="https://static.hokkaido-np.co.jp/image/article/size1/5/f/b/a/5fba2d8ebd3bd70cc1ffa6dec3220c80_1.webp?20261217064423" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://static.hokkaido-np.co.jp/image/article/size1/5/f/b/a/5fba2d8ebd3bd70cc1ffa6dec3220c80_1.webp?20261217064423" alt="" /&gt;&lt;/p&gt;&lt;p&gt;オホブラ 新たに7商品 推進委認証 北見で試食会 北海道新聞デジタル&lt;/p&gt;&lt;p&gt;配信元: 北海道新聞デジタル&lt;/p&gt;</description>
+    </item>
     <item>
       <title>北見の「防災備蓄倉庫」 過去の災害の教訓を - NHKニュース</title>
       <link>https://news.web.nhk/newsweb/na/nd-20261206de87122</link>
@@ -14,16 +24,6 @@
       <guid isPermaLink="false">cf0eb6d747acf426ad6da963edb3eb8c7b2a413092d0ae8aa5f67ab9aa62d2bc</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">NHKニュース</source>
       <description>&lt;p&gt;北見の「防災備蓄倉庫」 過去の災害の教訓を NHKニュース&lt;/p&gt;&lt;p&gt;配信元: NHKニュース&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>高騰する「サケ」、副市長の「無償譲渡」に波紋 北海道・北見（毎日新聞） - Yahoo!ニュース</title>
-      <link>https://news.yahoo.co.jp/articles/2f6aa3fef8ed51031c7c067227c284067d311ce6</link>
-      <pubDate>Wed, 16 Dec 2026 05:16:58 +0000</pubDate>
-      <guid isPermaLink="false">1627471ef042aea767f6fd5cd4bbf48539bdc3da68fa270314af71642ef5b913</guid>
-      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Yahoo!ニュース</source>
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000035-mai-000-1-view.jpg?exp=10800" />
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000035-mai-000-1-view.jpg?exp=10800" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000035-mai-000-1-view.jpg?exp=10800" alt="" /&gt;&lt;/p&gt;&lt;p&gt;高騰する「サケ」、副市長の「無償譲渡」に波紋 北海道・北見（毎日新聞） Yahoo!ニュース&lt;/p&gt;&lt;p&gt;配信元: Yahoo!ニュース&lt;/p&gt;</description>
     </item>
     <item>
       <title>高騰する「サケ」、副市長の「無償譲渡」に波紋 北海道・北見 (毎日新聞) - Yahoo!ニュース</title>
@@ -34,6 +34,16 @@
       <media:thumbnail url="https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ456Uvk4g7ZZIm_yYS84s3A77DrN3PHhUSqq0yU8Dr8AjzUU6NoKEVLN-9IOEyQiWgtHFynKru8yv-sF2-2GHrkAjfnkOF7Eb0ssIp-QX_xmg" />
       <media:content url="https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ456Uvk4g7ZZIm_yYS84s3A77DrN3PHhUSqq0yU8Dr8AjzUU6NoKEVLN-9IOEyQiWgtHFynKru8yv-sF2-2GHrkAjfnkOF7Eb0ssIp-QX_xmg" medium="image" />
       <description>&lt;p&gt;&lt;img src="https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ456Uvk4g7ZZIm_yYS84s3A77DrN3PHhUSqq0yU8Dr8AjzUU6NoKEVLN-9IOEyQiWgtHFynKru8yv-sF2-2GHrkAjfnkOF7Eb0ssIp-QX_xmg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;高騰する「サケ」、副市長の「無償譲渡」に波紋 北海道・北見 (毎日新聞) Yahoo!ニュース&lt;/p&gt;&lt;p&gt;配信元: Yahoo!ニュース&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>高騰する「サケ」、副市長の「無償譲渡」に波紋 北海道・北見（毎日新聞） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/2f6aa3fef8ed51031c7c067227c284067d311ce6</link>
+      <pubDate>Wed, 16 Dec 2026 05:16:58 +0000</pubDate>
+      <guid isPermaLink="false">1627471ef042aea767f6fd5cd4bbf48539bdc3da68fa270314af71642ef5b913</guid>
+      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Yahoo!ニュース</source>
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000035-mai-000-1-view.jpg?exp=10800" />
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000035-mai-000-1-view.jpg?exp=10800" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000035-mai-000-1-view.jpg?exp=10800" alt="" /&gt;&lt;/p&gt;&lt;p&gt;高騰する「サケ」、副市長の「無償譲渡」に波紋 北海道・北見（毎日新聞） Yahoo!ニュース&lt;/p&gt;&lt;p&gt;配信元: Yahoo!ニュース&lt;/p&gt;</description>
     </item>
     <item>
       <title>高騰する「サケ」、副市長の「無償譲渡」に波紋 北海道・北見 - 毎日新聞</title>
@@ -212,16 +222,6 @@
       <description>&lt;p&gt;北見 映像紀行 星空の魅力を伝えたい NHKニュース&lt;/p&gt;&lt;p&gt;配信元: NHKニュース&lt;/p&gt;</description>
     </item>
     <item>
-      <title>北見市のパラきたKids、命名権が応募ゼロ 50万円に値下げし来年1月再公募 - 47NEWS</title>
-      <link>https://www.47news.jp/15383819.html</link>
-      <pubDate>Tue, 15 Dec 2026 10:10:28 +0000</pubDate>
-      <guid isPermaLink="false">7a0bfb3211e0df42b24e5560d07a4f9be24b332890f799f6f8be8441af96d675</guid>
-      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">47NEWS</source>
-      <media:thumbnail url="https://img.cf.47news.jp/public/photo/db07f208c55d7bbf5937a0d445eb0405/photo.jpg" />
-      <media:content url="https://img.cf.47news.jp/public/photo/db07f208c55d7bbf5937a0d445eb0405/photo.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://img.cf.47news.jp/public/photo/db07f208c55d7bbf5937a0d445eb0405/photo.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見市のパラきたKids、命名権が応募ゼロ 50万円に値下げし来年1月再公募 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>北見市のパラきたKids、命名権が応募ゼロ 50万円に値下げし来年1月再公募 - 北海道新聞デジタル</title>
       <link>https://www.hokkaido-np.co.jp/article/1427244/?ref=top</link>
       <pubDate>Tue, 15 Dec 2026 10:10:28 +0000</pubDate>
@@ -230,6 +230,16 @@
       <media:thumbnail url="https://static.hokkaido-np.co.jp/image/article/size1/4/9/9/5/499541c573cd6c1d2bfd233b17ad7d94_1.webp?20261216101243" />
       <media:content url="https://static.hokkaido-np.co.jp/image/article/size1/4/9/9/5/499541c573cd6c1d2bfd233b17ad7d94_1.webp?20261216101243" medium="image" />
       <description>&lt;p&gt;&lt;img src="https://static.hokkaido-np.co.jp/image/article/size1/4/9/9/5/499541c573cd6c1d2bfd233b17ad7d94_1.webp?20261216101243" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見市のパラきたKids、命名権が応募ゼロ 50万円に値下げし来年1月再公募 北海道新聞デジタル&lt;/p&gt;&lt;p&gt;配信元: 北海道新聞デジタル&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>北見市のパラきたKids、命名権が応募ゼロ 50万円に値下げし来年1月再公募 - 47NEWS</title>
+      <link>https://www.47news.jp/15383819.html</link>
+      <pubDate>Tue, 15 Dec 2026 10:10:28 +0000</pubDate>
+      <guid isPermaLink="false">7a0bfb3211e0df42b24e5560d07a4f9be24b332890f799f6f8be8441af96d675</guid>
+      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">47NEWS</source>
+      <media:thumbnail url="https://img.cf.47news.jp/public/photo/db07f208c55d7bbf5937a0d445eb0405/photo.jpg" />
+      <media:content url="https://img.cf.47news.jp/public/photo/db07f208c55d7bbf5937a0d445eb0405/photo.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://img.cf.47news.jp/public/photo/db07f208c55d7bbf5937a0d445eb0405/photo.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見市のパラきたKids、命名権が応募ゼロ 50万円に値下げし来年1月再公募 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
     </item>
     <item>
       <title>＜回顧2026＞④北見市で進む学校再編 子どもの学校生活を一番に - 47NEWS</title>
@@ -301,11 +311,13 @@
     </item>
     <item>
       <title>北見の栗原学園で「ドローンサッカー大会」 北広島大会へ選考も（みんなの経済新聞ネットワーク） - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBLdWpUSUdzQk5lUVVxc1NEZF92MzZqZWlUZ1V4N2RXMFhKWkZETDByZkg4VkxhYkxhRHNQUm5oZWYzTzNqZlZLZHRZVVU3bEhtdEZTUGJvQUJKeS1aeV9rRGdzanJrRTRaTF8tSnVzUWpPOE8yZ0duRzlhMGtqNkU?oc=5</link>
+      <link>https://news.yahoo.co.jp/articles/828e0e87e41e7aae9805690bfc54b64e7ed5b724</link>
       <pubDate>Tue, 15 Dec 2026 05:09:02 +0000</pubDate>
       <guid isPermaLink="false">67aa279b99f8f9cbb2bf1fc1ee16608eff4d1c783795ce60b07ee402df847fd4</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Yahoo!ニュース</source>
-      <description>&lt;p&gt;北見の栗原学園で「ドローンサッカー大会」 北広島大会へ選考も（みんなの経済新聞ネットワーク） Yahoo!ニュース&lt;/p&gt;&lt;p&gt;配信元: Yahoo!ニュース&lt;/p&gt;</description>
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000045-minkei-000-1-view.jpg?exp=10800" />
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000045-minkei-000-1-view.jpg?exp=10800" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000045-minkei-000-1-view.jpg?exp=10800" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見の栗原学園で「ドローンサッカー大会」 北広島大会へ選考も（みんなの経済新聞ネットワーク） Yahoo!ニュース&lt;/p&gt;&lt;p&gt;配信元: Yahoo!ニュース&lt;/p&gt;</description>
     </item>
     <item>
       <title>宇崎竜童 弾き語りコンサート『JUST GUITAR JUST VOCAL』2027年3月北海道・北見で開催決定！ - Newscast.jp</title>
@@ -319,11 +331,13 @@
     </item>
     <item>
       <title>宇崎竜童 弾き語りコンサート『JUST GUITAR JUST VOCAL』2027年3月北海道・北見で開催決定！ - アットプレス</title>
-      <link>https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGWXpvMXVCRUhwZUpfX0M0WFlQdXdMcVBHUFdjcUpyRHNvTm5WdVFCcXRsQmZxQS1ZdUNEaEp4RURBQXROZFloZHM2Y1pCUG8?oc=5</link>
+      <link>https://www.atpress.ne.jp/news/8202538</link>
       <pubDate>Tue, 15 Dec 2026 04:30:00 +0000</pubDate>
       <guid isPermaLink="false">66778a7fbf762d5a618a80a195333e782f78d390f72ab8a78e510682920fd252</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">アットプレス</source>
-      <description>&lt;p&gt;宇崎竜童 弾き語りコンサート『JUST GUITAR JUST VOCAL』2027年3月北海道・北見で開催決定！ アットプレス&lt;/p&gt;&lt;p&gt;配信元: アットプレス&lt;/p&gt;</description>
+      <media:thumbnail url="https://www.atpress.ne.jp/attachments/PQ8Y3lxrvESTxagCuuor.jpg" />
+      <media:content url="https://www.atpress.ne.jp/attachments/PQ8Y3lxrvESTxagCuuor.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://www.atpress.ne.jp/attachments/PQ8Y3lxrvESTxagCuuor.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;宇崎竜童 弾き語りコンサート『JUST GUITAR JUST VOCAL』2027年3月北海道・北見で開催決定！ アットプレス&lt;/p&gt;&lt;p&gt;配信元: アットプレス&lt;/p&gt;</description>
     </item>
     <item>
       <title>「いい部屋ネット帯広店」が2026年12月17日（木）オープン - ニコニコニュース</title>
@@ -359,7 +373,9 @@
       <pubDate>Tue, 15 Dec 2026 03:00:00 +0000</pubDate>
       <guid isPermaLink="false">f1efa5bf43cf6bbb7eb4817cbcd788952dbac340cd044ef3e190877633ec57e9</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">ｄメニューニュース</source>
-      <description>&lt;p&gt;「北見たまねぎ、愛着も日本一に」　グリーンズ北見・丸山勇太さんの挑戦＜タマネギ　つなぐ恵み＞ ｄメニューニュース&lt;/p&gt;&lt;p&gt;配信元: ｄメニューニュース&lt;/p&gt;</description>
+      <media:thumbnail url="https://img.topics.smt.news.goo.ne.jp/picture/hokkaido/m_hokkaido-1423639.jpg" />
+      <media:content url="https://img.topics.smt.news.goo.ne.jp/picture/hokkaido/m_hokkaido-1423639.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://img.topics.smt.news.goo.ne.jp/picture/hokkaido/m_hokkaido-1423639.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;「北見たまねぎ、愛着も日本一に」　グリーンズ北見・丸山勇太さんの挑戦＜タマネギ　つなぐ恵み＞ ｄメニューニュース&lt;/p&gt;&lt;p&gt;配信元: ｄメニューニュース&lt;/p&gt;</description>
     </item>
     <item>
       <title>北見市、アクションプランで廃止の高齢者福祉会館６施設を売却へ 12月15日公募開始、1月22日まで - 北海道新聞デジタル</title>
@@ -433,7 +449,7 @@
     </item>
     <item>
       <title>デューン 砂の惑星PART3 イオンシネマ北見(北見) の上映時間・上映スケジュール - MOVIE WALKER PRESS</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE10bkw2amJ2MFNqT3lqTUpTOFJTMV9LaWhqYXB3dGl2THRfUjlXdXpNdW14ZjA1b2dfVFZQVllhcFpBZW0xSjJsOWhNenFma2hLUkV4c29aTi1rRTZ0Y1ZLUllB?oc=5</link>
+      <link>https://press.moviewalker.jp/mv92745/schedule/th408/</link>
       <pubDate>Mon, 14 Dec 2026 10:20:32 +0000</pubDate>
       <guid isPermaLink="false">6c51ad77c4cfd32b3e92c3c94e35fb05060f5d722d1d90592ef6095b64ec3cef</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">MOVIE WALKER PRESS</source>
@@ -451,11 +467,13 @@
     </item>
     <item>
       <title>休養施設「ぱるむ」を本年度で廃止へ 北見市教委、営業許可未取得で宿泊停止中 費用対効果鑑みて判断 - 47NEWS</title>
-      <link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZS01pZkRFaUFua2wyeUdVNk1zc08xWlMySGVzdGZIZjQ5MVkyYVg1STQyVkRtWXhJYkxYS1RjLTNTMWlpX0lNTE12cw?oc=5</link>
+      <link>https://www.47news.jp/15377751.html</link>
       <pubDate>Mon, 14 Dec 2026 08:29:56 +0000</pubDate>
       <guid isPermaLink="false">48ae7b52fc7f5f4e967fc5bc2063ce0a8236a86c76829d6eefd39f792275da23</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">47NEWS</source>
-      <description>&lt;p&gt;休養施設「ぱるむ」を本年度で廃止へ 北見市教委、営業許可未取得で宿泊停止中 費用対効果鑑みて判断 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
+      <media:thumbnail url="https://img.cf.47news.jp/public/photo/18bc6cfbf1948d36a6d3e8124e5ff82b/photo.jpg" />
+      <media:content url="https://img.cf.47news.jp/public/photo/18bc6cfbf1948d36a6d3e8124e5ff82b/photo.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://img.cf.47news.jp/public/photo/18bc6cfbf1948d36a6d3e8124e5ff82b/photo.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;休養施設「ぱるむ」を本年度で廃止へ 北見市教委、営業許可未取得で宿泊停止中 費用対効果鑑みて判断 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
     </item>
     <item>
       <title>休養施設「ぱるむ」を本年度で廃止へ　北見市教委、営業許可未取得で宿泊停止中　費用対効果鑑みて判断 - ｄメニューニュース</title>
@@ -480,7 +498,7 @@
     <item>
       <title>北見 遠隔支援で医療格差解消へ 道内の取り組み紹介する講演会 - NHKニュース</title>
       <link>https://news.web.nhk/newsweb/na/nd-20261214de91217</link>
-      <pubDate>Mon, 14 Dec 2026 05:45:25 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 05:45:00 +0000</pubDate>
       <guid isPermaLink="false">24dfe7e64d6357010f6a3df0dac699cab39e4d59d14dc7dc5fadd47ef454bd3b</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">NHKニュース</source>
       <media:thumbnail url="https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png" />
@@ -507,11 +525,13 @@
     </item>
     <item>
       <title>重い病気の子と家族を支える団体を紹介 北見で「えがおの架け橋フェスタ」 道主催の理解促進イベント - 北海道新聞デジタル</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wc1hxSTB1TkQydDdMa3VaYUFlYmNSMEYxS3M1bGpVVUxCUmFzck1QdVg1OXIzeElGNWZjTEhhRXd2YjQ0UjdoZ0MxLURSdHhqX01zWDNKWkk0dw?oc=5</link>
+      <link>https://www.hokkaido-np.co.jp/article/1426260/</link>
       <pubDate>Mon, 14 Dec 2026 04:30:04 +0000</pubDate>
       <guid isPermaLink="false">3aac9545d7229b95dbe1c2cdd2f98dca0569123d3b0ba3ccbb87c814c3b87503</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">北海道新聞デジタル</source>
-      <description>&lt;p&gt;重い病気の子と家族を支える団体を紹介 北見で「えがおの架け橋フェスタ」 道主催の理解促進イベント 北海道新聞デジタル&lt;/p&gt;&lt;p&gt;配信元: 北海道新聞デジタル&lt;/p&gt;</description>
+      <media:thumbnail url="https://static.hokkaido-np.co.jp/image/article/size1/5/b/5/e/5b5e35e7054e47a44e8843b295eabce0_1.webp?20261217064447" />
+      <media:content url="https://static.hokkaido-np.co.jp/image/article/size1/5/b/5/e/5b5e35e7054e47a44e8843b295eabce0_1.webp?20261217064447" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://static.hokkaido-np.co.jp/image/article/size1/5/b/5/e/5b5e35e7054e47a44e8843b295eabce0_1.webp?20261217064447" alt="" /&gt;&lt;/p&gt;&lt;p&gt;重い病気の子と家族を支える団体を紹介 北見で「えがおの架け橋フェスタ」 道主催の理解促進イベント 北海道新聞デジタル&lt;/p&gt;&lt;p&gt;配信元: 北海道新聞デジタル&lt;/p&gt;</description>
     </item>
     <item>
       <title>北見で小学生向け「美容のお仕事体験」 現役美容師らが技術指導｜北見経済新聞 - Howl.Link</title>
@@ -525,11 +545,13 @@
     </item>
     <item>
       <title>そろばんの腕競う 北見で小学生珠算競技大会 オホーツク管内の62人参加 家族の部も新設 - 47NEWS</title>
-      <link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MQVYzRWxSUG9mWnA3YWlOWW9ISzZOM0I1VVQ3N3A3NEl5eHE4a3hNVnlZQTJ3LXo0a1dCRFM4Nm9jOTlOZEFNekNCRQ?oc=5</link>
+      <link>https://www.47news.jp/15375808.html</link>
       <pubDate>Mon, 14 Dec 2026 01:59:05 +0000</pubDate>
       <guid isPermaLink="false">4974e6496b8be78add25ebed97c04e97d3937451ece6a1d5e40ee5e3ca36feaf</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">47NEWS</source>
-      <description>&lt;p&gt;そろばんの腕競う 北見で小学生珠算競技大会 オホーツク管内の62人参加 家族の部も新設 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
+      <media:thumbnail url="https://img.cf.47news.jp/public/photo/6af6924f2baecf2d1ce4aae9ddebd6c4/photo.jpg" />
+      <media:content url="https://img.cf.47news.jp/public/photo/6af6924f2baecf2d1ce4aae9ddebd6c4/photo.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://img.cf.47news.jp/public/photo/6af6924f2baecf2d1ce4aae9ddebd6c4/photo.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;そろばんの腕競う 北見で小学生珠算競技大会 オホーツク管内の62人参加 家族の部も新設 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
     </item>
     <item>
       <title>そろばんの腕競う 北見で小学生珠算競技大会 オホーツク管内の62人参加 家族の部も新設 - 北海道新聞デジタル</title>
@@ -633,7 +655,7 @@
     </item>
     <item>
       <title>VIVANT イオンシネマ北見(北見) の上映時間・上映スケジュール - MOVIE WALKER PRESS</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SR1J1SG9HMURhcmZmcXZWcnpwRkM4bTVPM0N2eTI0T3FkeVRYc29LVGFvWFNRbnFXVUdDc3JpYU1yaHNVSVZZaFAtOTJRQmFUQjNtamRSQklucG41RDJyNQ?oc=5</link>
+      <link>https://press.moviewalker.jp/mv94446/schedule/th408</link>
       <pubDate>Fri, 11 Dec 2026 20:08:56 +0000</pubDate>
       <guid isPermaLink="false">87624732b35562cebd97315d0d501105973fa865e75b995182fb10531db13685</guid>
       <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">MOVIE WALKER PRESS</source>
@@ -1174,16 +1196,6 @@
       <description>&lt;p&gt;&lt;img src="https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見・オホーツク（１２月１０日付）おくやみ 北海道新聞デジタル&lt;/p&gt;&lt;p&gt;配信元: 北海道新聞デジタル&lt;/p&gt;</description>
     </item>
     <item>
-      <title>北見市の2027年度予算、収支不足の見通し 物価高騰が影響 市長、基金充当も示唆 - 47NEWS</title>
-      <link>https://www.47news.jp/15354836.html</link>
-      <pubDate>Wed, 09 Dec 2026 09:21:35 +0000</pubDate>
-      <guid isPermaLink="false">69d1aa1969f23161ab65190c914c5369d5dd5925e746566fdacaa3669279db9b</guid>
-      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">47NEWS</source>
-      <media:thumbnail url="https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png" />
-      <media:content url="https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見市の2027年度予算、収支不足の見通し 物価高騰が影響 市長、基金充当も示唆 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>北見市の2027年度予算、収支不足の見通し 物価高騰が影響 市長、基金充当も示唆 - 北海道新聞デジタル</title>
       <link>https://www.hokkaido-np.co.jp/article/1423760/</link>
       <pubDate>Wed, 09 Dec 2026 09:21:35 +0000</pubDate>
@@ -1192,6 +1204,16 @@
       <media:thumbnail url="https://static.hokkaido-np.co.jp/image/ogp/category/1200x630/3/f15068739941eadda7738ac54954a4d5.jpg?20261210055933" />
       <media:content url="https://static.hokkaido-np.co.jp/image/ogp/category/1200x630/3/f15068739941eadda7738ac54954a4d5.jpg?20261210055933" medium="image" />
       <description>&lt;p&gt;&lt;img src="https://static.hokkaido-np.co.jp/image/ogp/category/1200x630/3/f15068739941eadda7738ac54954a4d5.jpg?20261210055933" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見市の2027年度予算、収支不足の見通し 物価高騰が影響 市長、基金充当も示唆 北海道新聞デジタル&lt;/p&gt;&lt;p&gt;配信元: 北海道新聞デジタル&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>北見市の2027年度予算、収支不足の見通し 物価高騰が影響 市長、基金充当も示唆 - 47NEWS</title>
+      <link>https://www.47news.jp/15354836.html</link>
+      <pubDate>Wed, 09 Dec 2026 09:21:35 +0000</pubDate>
+      <guid isPermaLink="false">69d1aa1969f23161ab65190c914c5369d5dd5925e746566fdacaa3669279db9b</guid>
+      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">47NEWS</source>
+      <media:thumbnail url="https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png" />
+      <media:content url="https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見市の2027年度予算、収支不足の見通し 物価高騰が影響 市長、基金充当も示唆 47NEWS&lt;/p&gt;&lt;p&gt;配信元: 47NEWS&lt;/p&gt;</description>
     </item>
     <item>
       <title>菓子職人や市職員が高校生の「先生」 北見緑陵高、課題研究で地域と連携 1次情報に触れる授業展開 - 北海道新聞デジタル</title>
@@ -1460,16 +1482,6 @@
       <media:thumbnail url="https://static.hokkaido-np.co.jp/image/article/size1/e/5/3/8/e5381d8f32e3a834d9c52341d827f216_1.webp?20261209052825" />
       <media:content url="https://static.hokkaido-np.co.jp/image/article/size1/e/5/3/8/e5381d8f32e3a834d9c52341d827f216_1.webp?20261209052825" medium="image" />
       <description>&lt;p&gt;&lt;img src="https://static.hokkaido-np.co.jp/image/article/size1/e/5/3/8/e5381d8f32e3a834d9c52341d827f216_1.webp?20261209052825" alt="" /&gt;&lt;/p&gt;&lt;p&gt;公取委が北見藤高で出前授業 独占禁止法をゲームで学ぶ 北海道新聞デジタル&lt;/p&gt;&lt;p&gt;配信元: 北海道新聞デジタル&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>北見 トンネルで車2台が衝突 2人搬送 路面凍結でスリップか - NHKニュース</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261208de88463</link>
-      <pubDate>Tue, 08 Dec 2026 08:05:00 +0000</pubDate>
-      <guid isPermaLink="false">bdcec209f8c48a0db4d95e2dc366ab995dc67a7561d8587d2507d8a05dfd8a98</guid>
-      <source url="https://news.google.com/rss/search?q=%E5%8C%97%E8%A6%8B%E5%B8%82&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">NHKニュース</source>
-      <media:thumbnail url="https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88463/20261208de88463_E0000255004_1_l.jpg" />
-      <media:content url="https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88463/20261208de88463_E0000255004_1_l.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88463/20261208de88463_E0000255004_1_l.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;北見 トンネルで車2台が衝突 2人搬送 路面凍結でスリップか NHKニュース&lt;/p&gt;&lt;p&gt;配信元: NHKニュース&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
