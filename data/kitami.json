@@ -1,5 +1,15 @@
 [
   {
+    "id": "b10604f21a80b17eb0d7d827235545cedece8780aba2bcc8ceb739a49c16fc2c",
+    "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDSnI3d3hqWU5OUmh3ZlpPV2FxMHJIT25yLXBVQ1dxaGplSWVCdm11dGduSkk4YlB2Vm9PRGNMNFJZQXpNaHpCZ2syTnNPTG1tZERzbmpmQVZzemdfOEZV?oc=5",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93284",
+    "title": "北見市 給水区域を縮小する条例可決・成立 道内で初 - NHKニュース",
+    "source": "NHKニュース",
+    "published": "2026-12-17T11:08:00+00:00",
+    "description": "北見市 給水区域を縮小する条例可決・成立 道内で初 NHKニュース",
+    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93284/20261217de93284_E0000286818_1_l.jpg"
+  },
+  {
     "id": "1c245fd5f57fc316799c69d46efad6a39283456e24a69842397b4f29a8fafe10",
     "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PV1d3b3hCN01yR1diRjdIeWlNUzdoN1NSZFM2VUhFT19WWnFaaU02TTdkT3YxRGk5MFNlTXlxMXZITllUeWZfcEpYX0VvUmtpaDZMY2VJbWFWUQ?oc=5",
     "url": "https://www.hokkaido-np.co.jp/article/1428708/",
@@ -20,16 +30,6 @@
     "image": "https://static.hokkaido-np.co.jp/image/ogp/category/1200x630/3/f15068739941eadda7738ac54954a4d5.jpg?20261217184522"
   },
   {
-    "id": "e9fbe1e3670619ef5a25b36870a941a97abae83dda108d79d74d126a7dd16713",
-    "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMDI4Q2FvNlpoWC00V2YxU0dQbkh3cjJzZjBSTEQ4Y0E0Q2k2R3ZOU25aTFo2bnZCX2ZJTTJPcEM3TzZxcVlDQUxXVQ?oc=5",
-    "url": "https://www.47news.jp/15393417.html",
-    "title": "＜これみっけ！＞6Fホール＝まちきた大通ビル・パラボ（北見市） レトロ感あふれる元映画館 催しに活用を - 47NEWS",
-    "source": "47NEWS",
-    "published": "2026-12-17T07:05:20+00:00",
-    "description": "＜これみっけ！＞6Fホール＝まちきた大通ビル・パラボ（北見市） レトロ感あふれる元映画館 催しに活用を 47NEWS",
-    "image": "https://img.cf.47news.jp/public/photo/62e6a308c718a8d5f4a4c33a1f77dc5a/photo.jpg"
-  },
-  {
     "id": "004b9927683e19a4e3447fdd0407a532acaa28972c0b3347991e8c51eb99138c",
     "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzME9SZGNwaTRSQXVvdUJnclpSZ2hhUWxpVXh5NzFMcTNLOVE2OGhObGpvamlpUU5la2ZJNlVyUldVcWpzMGlkRlFIRXB3TXBnSzJLNjcyZVZ6QQ?oc=5",
     "url": "https://www.hokkaido-np.co.jp/article/1428671/",
@@ -38,6 +38,16 @@
     "published": "2026-12-17T07:05:20+00:00",
     "description": "これみっけ！＞6Fホール＝まちきた大通ビル・パラボ（北見市） レトロ感あふれる元映画館 催しに活用を 北海道新聞デジタル",
     "image": "https://static.hokkaido-np.co.jp/image/article/size1/5/a/6/d/5a6d17a13ad3633fa3d151d166494495_1.webp?20261217185115"
+  },
+  {
+    "id": "e9fbe1e3670619ef5a25b36870a941a97abae83dda108d79d74d126a7dd16713",
+    "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMDI4Q2FvNlpoWC00V2YxU0dQbkh3cjJzZjBSTEQ4Y0E0Q2k2R3ZOU25aTFo2bnZCX2ZJTTJPcEM3TzZxcVlDQUxXVQ?oc=5",
+    "url": "https://www.47news.jp/15393417.html",
+    "title": "＜これみっけ！＞6Fホール＝まちきた大通ビル・パラボ（北見市） レトロ感あふれる元映画館 催しに活用を - 47NEWS",
+    "source": "47NEWS",
+    "published": "2026-12-17T07:05:20+00:00",
+    "description": "＜これみっけ！＞6Fホール＝まちきた大通ビル・パラボ（北見市） レトロ感あふれる元映画館 催しに活用を 47NEWS",
+    "image": "https://img.cf.47news.jp/public/photo/62e6a308c718a8d5f4a4c33a1f77dc5a/photo.jpg"
   },
   {
     "id": "671253aa9aae3d39ae5cde68ad9f67819cd6d39b9c9e01e0cf8538c166c27662",
@@ -95,7 +105,7 @@
     "url": "https://digitalpr.jp/r/151175",
     "title": "北見工業大学が在学生対象の「ビジネスアイデアコンテスト2026」を実施 ― 「MIRISE：MRで楽しく続けられる多人数参加型リハビリ支援」が最優秀賞に - Digital PR Platform",
     "source": "Digital PR Platform",
-    "published": "2026-12-16T23:23:00+00:00",
+    "published": "2026-12-16T23:23:01+00:00",
     "description": "北見工業大学が在学生対象の「ビジネスアイデアコンテスト2026」を実施 ― 「MIRISE：MRで楽しく続けられる多人数参加型リハビリ支援」が最優秀賞に Digital PR Platform",
     "image": "https://digitalpr.jp/simg/3179/151175/715_400_202612170820196b231cb3a4730.jpg"
   },
@@ -108,6 +118,16 @@
     "published": "2026-12-16T23:20:19+00:00",
     "description": "北見工業大学が在学生対象の「ビジネスアイデアコンテスト2026」を実施 ― 「MIRISE：MRで楽しく続けられる多人数参加型リハビリ支援」が最優秀賞に 沖縄タイムス社",
     "image": "https://digitalpr.jp/release/media/3179/151175/202612170820196b231cb3a4730.jpg"
+  },
+  {
+    "id": "91df0741b433cb6565fb3d9428c48ec854b58dc3db3f5fee6d76a393327fbce8",
+    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ud1hpWldINEVaTjR4cnZ0NmhIX1pDbkpmZE01TnpkUFBSWUdQSWVXaTFRX0hockZuMHptS29PaTRXVm5OWnFZUi02ZVJxNTZBUzVnZzhHbEpsQQ?oc=5",
+    "url": "https://www.hokkaido-np.co.jp/article/1428220/",
+    "title": "＜北見市合併20年 平成の大合併を歩く＞下 津別町 財源と人材 自立を模索 - 北海道新聞デジタル",
+    "source": "北海道新聞デジタル",
+    "published": "2026-12-16T20:00:00+00:00",
+    "description": "＜北見市合併20年 平成の大合併を歩く＞下 津別町 財源と人材 自立を模索 北海道新聞デジタル",
+    "image": "https://static.hokkaido-np.co.jp/image/article/size1/a/f/2/7/af27f177524231dba529e69c33a16ea6_1.webp?20261218013433"
   },
   {
     "id": "991ebf019d5d69c5e1a1960050416e23edf9bda1f270691219e1c232476e1fc8",
@@ -127,7 +147,7 @@
     "source": "NHKニュース",
     "published": "2026-12-16T08:12:23+00:00",
     "description": "北見の「防災備蓄倉庫」 過去の災害の教訓を NHKニュース",
-    "image": null
+    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87122/20261206de87122_E0000246434_1_l.jpg"
   },
   {
     "id": "1829e8f95f207a4ed0e59dcf63954023b78337e94cf37c6993162f3075d35686",
@@ -310,16 +330,6 @@
     "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg"
   },
   {
-    "id": "f005024b50c4c49baf621a82a5bc5f5f8c8631053e1529ef782950d3d0916580",
-    "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3SVFxSjVPRDFsNmNKaHlwYXBWZXNCNzF3N3gyX1hpb0dBMkVoQnMzSkhsTWRmRWZtTzJFRVJsZGNCZmlPaHg3aDhtWTB3bWpJc0hHWl90UFJmcTkwYU1zaXFNMlBGT25BTUdGbXNNam5hQUJNcGVlYzRBeDnSAYIBQVVfeXFMUFFTcVdfdzZqUXJSNG1aVTRVQzc4eGdneElPbVVtMUE4NGkwLThEaG42S3BlUmQ0RlpPdmhKN2EzbF9OWGpDZFRvNHVNZG1ReV9Oa0xFWW1ONXJtYTJWdVlIRk5zcXdGaENHWm5ONDlGOXRvNkJDOW1qa294aVhwMVlQQQ?oc=5",
-    "url": "https://topics.smt.docomo.ne.jp/article/hokkaido/region/hokkaido-1427242",
-    "title": "＜回顧2026＞④北見市で進む学校再編　子どもの学校生活を一番に - ｄメニューニュース",
-    "source": "ｄメニューニュース",
-    "published": "2026-12-15T10:16:41+00:00",
-    "description": "＜回顧2026＞④北見市で進む学校再編　子どもの学校生活を一番に ｄメニューニュース",
-    "image": "https://img.topics.smt.news.goo.ne.jp/picture/hokkaido/m_hokkaido-1427242.jpg"
-  },
-  {
     "id": "51415f624ff620ec0bb8479c6dd739b703038e77a12d0186e93411c842a66c8f",
     "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12ZDBRS2ZQTXhzM1RGSlpzNmRFV1NGYWtNR3k3cTc1R0sxV0czY0J0NG1uRVdaRHl6VXo1X25FMmdTYWJhWmVXemJ4bkpMOHUxcVRjMkxQTE5KQzhfZXg4?oc=5",
     "url": "https://news.web.nhk/newsweb/na/nd-20261215de92008",
@@ -327,7 +337,7 @@
     "source": "NHKニュース",
     "published": "2026-12-15T10:11:35+00:00",
     "description": "北見 映像紀行 星空の魅力を伝えたい NHKニュース",
-    "image": null
+    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de92008/20261215de92008_E0000277875_1_l.jpg"
   },
   {
     "id": "58e7d9fa99dfa5d7c795ccd7f75556068a859a99dbd5dd98aee42872b7eec0ca",
@@ -350,6 +360,16 @@
     "image": "https://img.cf.47news.jp/public/photo/db07f208c55d7bbf5937a0d445eb0405/photo.jpg"
   },
   {
+    "id": "3d89aa0fe65eb653349c83397659567f5dfad34b62b45b90a54b569a863fd7e9",
+    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54d0paX3ZyRzl6eGVnUzBBS2RaRXByLWpJWG9mMW1qdVpEWi1BUUJwOEY0TWlqV3g0US1rWWRxanpmbU1uYXI0SFhMRWdNREpZU21uUmVtY3RXZw?oc=5",
+    "url": "https://www.hokkaido-np.co.jp/article/1427242/",
+    "title": "＜回顧2026＞④北見市で進む学校再編 子どもの学校生活を一番に - 北海道新聞デジタル",
+    "source": "北海道新聞デジタル",
+    "published": "2026-12-15T10:06:11+00:00",
+    "description": "＜回顧2026＞④北見市で進む学校再編 子どもの学校生活を一番に 北海道新聞デジタル",
+    "image": "https://static.hokkaido-np.co.jp/image/article/size1/9/2/d/0/92d0d1627232efd6f7bd8164a627c891_1.webp?20261216101249"
+  },
+  {
     "id": "b68e000a27b62e9b711b5c8953e465fa6cbe53207de21a710f4bb35a8ff668af",
     "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mcG5pVVFtRlNvVTh4SG1ETmc0THV5UzhDYlVrX2I4UHFTd0lyeGVfQWFUN1A2aVJmQVNraGdyVmxkWV9MMHduQnBiYw?oc=5",
     "url": "https://www.47news.jp/15383812.html",
@@ -360,14 +380,14 @@
     "image": "https://img.cf.47news.jp/public/photo/ea3684c1d47b6f9d0eeed337e361407f/photo.jpg"
   },
   {
-    "id": "3d89aa0fe65eb653349c83397659567f5dfad34b62b45b90a54b569a863fd7e9",
-    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54d0paX3ZyRzl6eGVnUzBBS2RaRXByLWpJWG9mMW1qdVpEWi1BUUJwOEY0TWlqV3g0US1rWWRxanpmbU1uYXI0SFhMRWdNREpZU21uUmVtY3RXZw?oc=5",
-    "url": "https://www.hokkaido-np.co.jp/article/1427242/",
-    "title": "＜回顧2026＞④北見市で進む学校再編 子どもの学校生活を一番に - 北海道新聞デジタル",
-    "source": "北海道新聞デジタル",
-    "published": "2026-12-15T10:06:11+00:00",
-    "description": "＜回顧2026＞④北見市で進む学校再編 子どもの学校生活を一番に 北海道新聞デジタル",
-    "image": "https://static.hokkaido-np.co.jp/image/article/size1/9/2/d/0/92d0d1627232efd6f7bd8164a627c891_1.webp?20261216101249"
+    "id": "f005024b50c4c49baf621a82a5bc5f5f8c8631053e1529ef782950d3d0916580",
+    "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3SVFxSjVPRDFsNmNKaHlwYXBWZXNCNzF3N3gyX1hpb0dBMkVoQnMzSkhsTWRmRWZtTzJFRVJsZGNCZmlPaHg3aDhtWTB3bWpJc0hHWl90UFJmcTkwYU1zaXFNMlBGT25BTUdGbXNNam5hQUJNcGVlYzRBeDnSAYIBQVVfeXFMUFFTcVdfdzZqUXJSNG1aVTRVQzc4eGdneElPbVVtMUE4NGkwLThEaG42S3BlUmQ0RlpPdmhKN2EzbF9OWGpDZFRvNHVNZG1ReV9Oa0xFWW1ONXJtYTJWdVlIRk5zcXdGaENHWm5ONDlGOXRvNkJDOW1qa294aVhwMVlQQQ?oc=5",
+    "url": "https://topics.smt.docomo.ne.jp/article/hokkaido/region/hokkaido-1427242",
+    "title": "＜回顧2026＞④北見市で進む学校再編　子どもの学校生活を一番に - ｄメニューニュース",
+    "source": "ｄメニューニュース",
+    "published": "2026-12-15T10:06:00+00:00",
+    "description": "＜回顧2026＞④北見市で進む学校再編　子どもの学校生活を一番に ｄメニューニュース",
+    "image": "https://img.topics.smt.news.goo.ne.jp/picture/hokkaido/m_hokkaido-1427242.jpg"
   },
   {
     "id": "2e7dde582509917015871c6ac4f0294340bd41e69439b352bb6c3a86edc8cbe7",
@@ -1478,25 +1498,5 @@
     "published": "2026-12-09T03:20:06+00:00",
     "description": "北見・端野小6年・佐藤さん 初の全国小学生バドミントンへ 「ベスト8狙う」 47NEWS",
     "image": "https://img.cf.47news.jp/public/photo/db344149e27837a821906b24466f6ccc/photo.jpg"
-  },
-  {
-    "id": "cdea73e279db5540b47628275bc7f77a09802c9518a2e7c0b65472bda66cf8fa",
-    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkRsQ2VSbEQwaEFiVVJnQmFNcnRPcG9YelFqMnlFVUNTNHNNTUVfVE12X0djbjAxN2dOMzF0bWQxdTEzSXpqbW5pcVFETDFXQkF4QUl6N2JEWUI2aThuOWV3cHlIbmpqUWNLQWZrWUVJRkpGMHZOelJoZG9WRXpWTXFUNEYyelJDRlQzRmp1QUdNUWlCZS1DUVJTZUnSAaIBQVVfeXFMTXJxS2NIZFRZUlItYmR3bWVrREpkNmhNRFJfb3ltNU5xU0I0TWd6VTM3bGt1aDlvYXh0TnFMZ19lYVRLaGd2NWIzSUZsU0hwQkFrNm1MVmdwbXVaeGdiNFhrT2FLMXdRRGtoUWJnREw2YTJobTJrQVNJY2UtN0VXWGdGakhsU3hkUUVpVEVncmRrdWtsZXNUd3AxUnNKdnJ0LTFR?oc=5",
-    "url": "https://topics.smt.docomo.ne.jp/article/fushinsha_joho/region/fushinsha_joho-1503235704411931000",
-    "title": "（北海道）北見市常盤町６丁目で盗撮　１２月４日 - ｄメニューニュース",
-    "source": "ｄメニューニュース",
-    "published": "2026-12-09T03:19:00+00:00",
-    "description": "（北海道）北見市常盤町６丁目で盗撮　１２月４日 ｄメニューニュース",
-    "image": "https://img.topics.smt.news.goo.ne.jp/region_tmb/16_9/012084.png?fushinsha_joho-1503235704411931000"
-  },
-  {
-    "id": "fa24c60a85fffc57a41937f5d2dfe4173c55e60d589de062fa62219031f19953",
-    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVUWd2b0E3VkJXWk4xNGgxcm9XcjF3R3NBNXA0N0NkbXBodnJPWVZQR2pOT2dUVkJqTXBXUXNGeS1CZHllTXFEMVFJbUtBV0dqNHhGaE5WUllPZw?oc=5",
-    "url": "https://www.hokkaido-np.co.jp/article/1423542/?ref=top",
-    "title": "北見で小学生の美容仕事体験 1月12日開催、ヘアカラーやネイルなど無料でプロが指導 - 北海道新聞デジタル",
-    "source": "北海道新聞デジタル",
-    "published": "2026-12-09T03:09:15+00:00",
-    "description": "北見で小学生の美容仕事体験 1月12日開催、ヘアカラーやネイルなど無料でプロが指導 北海道新聞デジタル",
-    "image": "https://static.hokkaido-np.co.jp/image/ogp/category/1200x630/3/f15068739941eadda7738ac54954a4d5.jpg?20261209144640"
   }
 ]
