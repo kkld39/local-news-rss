@@ -67,6 +67,13 @@
     "next_retry": "2026-12-17T12:24:57.714076+00:00",
     "url": "https://x.com/tokorokanko/status/2133026164541444187"
   },
+  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5WdmgyZDlBTU5iNEdydnBvSGtqYXRSbm9PZWRCTHFmU2VyRF9NYnNUSkp4VURsYkZWYUs2ano5Vi0yYlk?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://digitalpr.jp/simg/3179/151175/715_400_202612170820196b231cb3a4730.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://digitalpr.jp/r/151175"
+  },
   "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kYUhxODluSTZKU25FYi1kcElQdUlrXzRhd0Z6S09nZnhrb3VnZy1CSTFpZFV3NGlWdkdfZFZmeWV3dw?oc=5": {
     "attempts": 3,
     "error": "No representative image",
@@ -87,6 +94,13 @@
     "image": "https://www.decn.co.jp/inc/hp_image/altimage.jpg",
     "next_retry": "2026-12-17T12:24:57.714076+00:00",
     "url": "https://www.decn.co.jp/?p=191596"
+  },
+  "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KNkxROUtNMTlUcXg1VFM4UFo4N29jcEpOM0p1NzRaZy1wdWpITFVkZ0tPYjBVemtMX2xudUZFX1d2WElTNmhv?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://www.decn.co.jp/inc/uploads/2026/12/202612170412003-1.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://www.decn.co.jp/?p=191819"
   },
   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83blIzMVJ6RFlTOXNDRzlmeUYwdGZkamplZVBFR1BveW11NVZjcU1qTTF0TksxY3o5MVoxZTNWbDBIY3pEaGZn?oc=5": {
     "attempts": 1,
@@ -298,6 +312,13 @@
     "next_retry": "2026-12-17T01:11:48.464450+00:00",
     "url": "https://allatanys.jp/blogs/32061/"
   },
+  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xdDZWSDc1UVloOXZhT3lEOUpPT3pYLWN2WG9rdGN1N0JLTlZHZFZpTnhKOWx0c1huMEhfYWk3SUJwSzJkVmtQWA?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://hjweb.jp/wp-content/uploads/2026/12/b695043c000470504db667bd3027e031.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://hjweb.jp/article/2914455/"
+  },
   "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ndmVtSEM5bjlYWFljVEhWbTZqZkFkWFJPZm5kMDE0WkJaeDJydWxGM2piUkZURlV4X2ROZmR0WC1xMEJub0tpUQ?oc=5": {
     "attempts": 3,
     "error": "ValueError: HTTP 403",
@@ -345,13 +366,6 @@
     "next_retry": "2026-12-02T11:51:51.773633+00:00",
     "url": "https://funeco.jp/news/news-37833/"
   },
-  "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNMTFpbldUR2dPZW53TkN2TFJhNjJJbXZtOGZHZVBSS3FzVkxvSDZITldLSnhSdmtPRjN0MG4wOUVTMXdtaG5aU1Rn?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://funeco.jp/wp-content/uploads/2026/11/ffca7d76dc55a57b2cdb0eabc1d3673b.jpg",
-    "next_retry": "2026-11-22T09:54:26.407475+00:00",
-    "url": "https://funeco.jp/news/news-37612/"
-  },
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGWXpvMXVCRUhwZUpfX0M0WFlQdXdMcVBHUFdjcUpyRHNvTm5WdVFCcXRsQmZxQS1ZdUNEaEp4RURBQXROZFloZHM2Y1pCUG8?oc=5": {
     "attempts": 1,
     "error": null,
@@ -372,6 +386,13 @@
     "image": "https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg",
     "next_retry": "2026-12-14T17:43:30.904932+00:00",
     "url": "https://www.fnn.jp/articles/-/1170578"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zMGFVYk1feUQtY1BJRUtxMDZQVndnSTZ2OFRfNTdRT3JwQmJrc0hjclFHU014SHRFN3MyZWhvdFZUVVlvVGtkTWpJVU15dw?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b11a1eaac50858497404001559bedbbb109587.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://www.fnn.jp/articles/-/1172708"
   },
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12eHdoT2lOUGRjbjFiNlBrb2JoRTZiUnlfMXVONXFCUi0yMENqd0tRUDdvOXJ3MEhxc2MtSUYtSmNLTmZUOTZzT0JyQlVwdw?oc=5": {
     "attempts": 1,
@@ -617,13 +638,6 @@
     "image": "https://hre-net.com/wordpress/wp-content/uploads/2026/11/261124_わっかないユアーズパース-2-1.jpg",
     "next_retry": "2026-11-30T17:51:46.111082+00:00",
     "url": "https://hre-net.com/keizai/ryutu/96134/"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04am1GMEE0YXJYMXR5OFloSkFYYlBQZlZPV01SV0lDWFdnR1hnVTZyWjBQZjNjRHYya1FtY3N1U2twVG54TTI1TEhWOW9aOGI2Smc?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://www.sumu-log.com/wp-content/uploads/2026/11/PXL_20261126_080428397.NIGHT_.jpg",
-    "next_retry": "2026-11-30T17:51:46.111082+00:00",
-    "url": "https://www.sumu-log.com/archives/79801/"
   },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nNnY2dThJRnhGRklCMjRUYVE4T2VhcEZYYnFmTDdrNXRJZTAtbmJGTkQzUUpVVnl0RWdIRUJ4RExPdklMUDR5M3p4cktvMUJVWlE?oc=5": {
     "attempts": 1,
@@ -994,13 +1008,6 @@
     "next_retry": "2026-12-13T10:34:48.860746+00:00",
     "url": "https://www.hokkaido-np.co.jp/article/1423902/"
   },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pRVBEOWlSbGRkT2FOZkcwWFEwRWs3RUYxTzBnZ1NDczNTTkF5eU5rUm9MSWJ4QUxDSmhXaVNmbWlTVExqSEk1bWdpWFhFS3BtZlBnczJZV2p1dw?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://static.hokkaido-np.co.jp/files/image/logo/logo_ogp.jpg",
-    "next_retry": "2026-11-22T17:32:51.948440+00:00",
-    "url": "https://www.hokkaido-np.co.jp/article/1412910/"
-  },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tQXJudndmZFV6LTZlMDZCRXh2eXpWajRIcXZMMHBBTDRHbHJqTkhnU2dzempYZ24tWGJ2UVRWdnoyUlY4cXJmaThCdEFGLThzMi0zcTRzd24tZw?oc=5": {
     "attempts": 1,
     "error": null,
@@ -1105,13 +1112,6 @@
     "image": "https://static.hokkaido-np.co.jp/image/article/size1/a/e/1/c/ae1c137e9e0d529fb1711b95b37b7aa3_1.webp?20261211122903",
     "next_retry": "2026-12-12T03:28:22.361990+00:00",
     "url": "https://www.hokkaido-np.co.jp/article/1424590/"
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ERndTaXNVRjNoeDhaV0JXS3VMM1ZMSWNpcVJXd1NFZnBTTkVmVXhtdmV3UXlSNkpnd2VhZmk2dXROaWlMV3JfN2U1aHJBYm8yTUJQcnlVbG9aZw?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://static.hokkaido-np.co.jp/image/article/size1/e/5/3/8/e5381d8f32e3a834d9c52341d827f216_1.webp?20261209052825",
-    "next_retry": "2026-12-09T20:27:42.023152+00:00",
-    "url": "https://www.hokkaido-np.co.jp/article/1422925/"
   },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ERzV2M05ZX01WcWZzYjhheHhZYmZtaFYwRWVJMVhtZzNiNU5ndUd0RmdRX3U0T1BOVWpfMl9uWjk2Q1AzSHhzSDYtOVZPX3RmZTVKTEVBRUR2dw?oc=5": {
     "attempts": 1,
@@ -1253,13 +1253,6 @@
     "next_retry": "2026-12-17T01:11:48.464450+00:00",
     "url": "https://www.hokkaido-np.co.jp/article/1427232/"
   },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Mi1sbnFzWVVWZEpwZ01iQTVFdElaSnNFZTBqNUZRX3ZEcm1fS2tXMW5scUJ0eXRZWlVqZURvVTQzMXhZRGZiOGg0SHQtSFdCS1d6alh6RGpfUQ?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://static.hokkaido-np.co.jp/image/article/size1/3/4/d/a/34da914f9fd60b783b9bd8e16dd1df84_1.webp?20261209052817",
-    "next_retry": "2026-12-09T20:27:42.023152+00:00",
-    "url": "https://www.hokkaido-np.co.jp/article/1422961/"
-  },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DYm5QY3lLSzR0MDFST1ozWDJqSWtELVl5Zkx1VG5lZVJOVTlsUEdfYWE1WURTS3BpVEcwMUd0RlZUemJha3AwVS1nalFqbXRfTU5NVG9LMmpJZw?oc=5": {
     "attempts": 1,
     "error": null,
@@ -1289,9 +1282,11 @@
     "url": "https://www.hokkaido-np.co.jp/article/1424247/"
   },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OZF94cU1VY0huN2lBcTNvMzVfTDhYcXN0d1A0MDJhVERkazFqMjZqcHFERmlQdTFTWW51SWZLVXJ1V0NBNXhCSndLNF9BZk4wVWZNZVE0SU1NZw?oc=5": {
-    "attempts": 1,
-    "error": "ValueError: HTTP 429",
-    "next_retry": "2026-12-17T01:11:48.464450+00:00"
+    "attempts": 2,
+    "error": null,
+    "image": "https://static.hokkaido-np.co.jp/image/article/size1/4/3/f/5/43f5906e84cba494bb871b635115d565_1.webp?20261217112612",
+    "next_retry": "2026-12-19T02:25:47.555292+00:00",
+    "url": "https://www.hokkaido-np.co.jp/article/1427551/"
   },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YX3M2aWt5cUExaWZlM2FSMG5vaTgyNlo0TlpFQ0JBc0M5cnh4RDk0SHVSQ3lFekk4V2pMSlRWRHkwS2lwQ1NtcTNBZ0k0MU9EQ3hTMEhNdDRMQQ?oc=5": {
     "attempts": 1,
@@ -1390,13 +1385,6 @@
     "image": "https://static.hokkaido-np.co.jp/image/article/size1/4/1/4/e/414e9a7f454595c05de8a82336fbed9c_1.webp?20261209144632",
     "next_retry": "2026-12-10T05:46:09.101905+00:00",
     "url": "https://www.hokkaido-np.co.jp/article/1423548/"
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQNHFnN3VUNWJUcEV2NE9nYTRhVWVWb2NSbExxc1EyUGlKSUUxRHpTQmpDbGFVbnRwVldSelVSallJUm1WVnpaVVhXd1paZUhnS3d1RnNwUnNXdw?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://static.hokkaido-np.co.jp/image/article/size1/f/b/2/3/fb231dc8133da920edc79942d1de48dc_1.webp?20261209052821",
-    "next_retry": "2026-12-09T20:27:42.023152+00:00",
-    "url": "https://www.hokkaido-np.co.jp/article/1422942/"
   },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUZ1BYRTRtd0FVcTZSdUVCS3NmNmtfSGNRNXY2STZxTEFuQ093SXlENkduVjUzVkg2X28tZF9XVi1Ua0ZVMzJER1J6eDQxNHo5NGFMZ2NFaE5PQQ?oc=5": {
     "attempts": 1,
@@ -1672,6 +1660,13 @@
     "next_retry": "2026-12-15T07:54:32.964030+00:00",
     "url": "https://www.tokyo-takken.or.jp/activity-report/26"
   },
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHUXJZR3ZXMFJmSlVYWGFiOC1OdFoxd3lsZUNfWWVGZ0ZOY2d0WjY1cWVqUThyekxxUEZ0Z2RZSmdtZlRqU3ZHZ0tfcWdjcEVHSk1sM2FrdWFXQUc1eEE?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://digitalpr.jp/release/media/3179/151175/202612170820196b231cb3a4730.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://www.okinawatimes.co.jp/articles/-/1990455"
+  },
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSmJrZG8zamItQnF3cWxYSG9KcDNtbXVsMDB0aTFBS3pXNk52VU5VNDZQVDZtLU5SRFdWdHRLVFVxUTNnTnQzeXB0bGViUXE0bkwwTjFfNmltTTBsbm1XejdoRQ?oc=5": {
     "attempts": 1,
     "error": null,
@@ -1694,9 +1689,9 @@
     "url": "https://tamapon.com/2026/11/30/tama-eigasho2026repo2/"
   },
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IZHVYa1pqQk9OUnlXSm80ZkVYcnJsMW5sQ3RocUIxTmxzbmUwSnZnY0JSd3pRQTJZcFM1d2V0UllSaTZfLS14UDhHWTF5el9yTHFVeTBvZFZKMnpZNk9hUQ?oc=5": {
-    "attempts": 1,
+    "attempts": 2,
     "error": "ValueError: HTTP 404",
-    "next_retry": "2026-12-17T01:11:48.464450+00:00",
+    "next_retry": "2026-12-19T02:25:47.555292+00:00",
     "url": "https://press.moviewalker.jp/mv92745/schedule/th51/"
   },
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SR1J1SG9HMURhcmZmcXZWcnpwRkM4bTVPM0N2eTI0T3FkeVRYc29LVGFvWFNRbnFXVUdDc3JpYU1yaHNVSVZZaFAtOTJRQmFUQjNtamRSQklucG41RDJyNQ?oc=5": {
@@ -1901,6 +1896,20 @@
     "image": "https://tamapon.com/wp-content/uploads/2026/12/2L8A3150.jpeg",
     "next_retry": "2026-12-12T03:28:22.361990+00:00",
     "url": "https://tamapon.com/2026/12/11/tamacenter-partnership/"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xVzJkWGg5aXJXWngxOTBpRmxWR0lCZ0RIaTRINkVWM3FaY1U4WnJLVU1rN2FubmdER3RhZ3A1dF9pLTdabjd4TUlndVhGLW9KRVhNazFtaDVUQ1pxV3BOVjVvUzU?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://www.townnews.co.jp/0304/images/a001498580_05.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://www.townnews.co.jp/0304/2026/12/17/866363.html"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83OHdCTnowUXhtdDk4OXJnYXNRekFidVNVSWljTlkyamVUTWx5R2xPb25MVlJNVDRlSTZiNUNXNGQwdkFFeG9KVUtHUjBzRnBYY2Z5RmlTSy13V1VDS05UUmN4dFQ?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://www.townnews.co.jp/0306/images/a001497161_02.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://www.townnews.co.jp/0306/2026/12/17/866383.html"
   },
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83ZjVvaXdVX2llSkVPYXEwa3FaTXhmTjhvZkROV1BzZ19qS1NQVEdCV1VXaDNNcTlEZ3I0ZThMLWstM1J3VExkQ05nR2ZxT1FjdkdBaGpxeWh5UXlPQVlCUHhkbFM?oc=5": {
     "attempts": 1,
@@ -2256,12 +2265,19 @@
     "next_retry": "2026-12-16T05:08:30.084865+00:00",
     "url": "https://article.auone.jp/41911e2c-047f-49d9-8e63-f65ba1998a6c"
   },
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vSmxCTFduemdIdzE5c0ZWaFJrSS1MclhEUUxUSjhWVmZFbWdTbWkweVNwajg5dVZFTV9ZTGFrb0JIZmpzaFRZLTdWaEhJQWtSSlRqeXhsbE9HV1NVM2pjTnB5TlZkY3ozeEFkTHZB?oc=5": {
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VT2lfVUl6S3ktRnByNVJYNnhqMVRwQ2YzN3FzUGx3Y2NBSFpFcm1MYzhmUHlScTFZTFo1RzgwRnlmcUhxV2Via3dVYTVOdHBXUzV0bmVwU3RGSFg3d1lNVDVXekhmNnBoVlhwZk93?oc=5": {
     "attempts": 1,
     "error": null,
-    "image": "https://portal.auone.jp/media/thumbnails/2026/11/30/https___trafficnews_jp_post_731543_w600.webp",
-    "next_retry": "2026-12-01T08:40:25.176244+00:00",
-    "url": "https://article.auone.jp/6976fc42-1862-4519-9332-5cd6a39c2e86"
+    "image": "https://portal.auone.jp/media/thumbnails/2026/12/16/https___news_jp_i_1506070183184728522_w1200.webp",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://article.auone.jp/63b6ab63-67ad-47fc-890b-485e8b7a3627"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVDh1aHViVG0wX3BfUE1jUGI2X1ZjV1pTSWZOM09rdDdtR3k2TThWZ3cwX1Jza0UxLWpXQ2Y2N21INFlzQ3B3dkxUN1NOVXNZNXdsTlpKRTdVQTVkWHR4R0dZUGl4SmZ5LXMtTkVR?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://portal.auone.jp/media/thumbnails/2026/12/17/https___news_jp_i_1506085077479031239_w1200.webp",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://article.auone.jp/0fcf7ed8-75b8-4cbd-81bb-3acd39aa167a"
   },
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxVGpLcGpxZ2dGTGE5SUU0ODhpMEdRejlVVno4bHpGY3NreFVlOV9PNkpRLWxxRXVSZF9pU1Q0MmlvZ0sway11aXRuZUExLWQ1MGpCcU9ZV1RqSERhTFhKZzBqdHdsdFRKZGlrVl9B?oc=5": {
     "attempts": 1,
@@ -2367,13 +2383,6 @@
     "next_retry": "2026-12-07T17:09:29.555944+00:00",
     "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-864640"
   },
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EQ09nZ2RfVmd3TW9hNWhuNzFSa0x2cUwxcjA5LTktYkk3c29wWXNNV1J5LV9tdFNfVU9JNTNoN1FhSlRjN2xLSEVIcXhxVS1wOVU4SEtwa2FqSFk5aG9IU05DVHBSMTJ3dVlkdHp4NUVibHZULWpLTUFNUdIBgAFBVV95cUxPZ3hOTlhVY1dwVlZhY1pWNVZYTFJPbjQtM3VLRWc1N0NsazRPelNZZHdwZHBCQUs4N2Z0QURMMThXbF92UHZ1OVRIU0lfSVh3WHh3eDNwcGhHSm9kTXIxUVcwT2gxanNnZ0UwVmtWS3BqeTEzdHltMzlyazN4NHVyRg?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://img.topics.smt.news.goo.ne.jp/picture/townnews/m_townnews-863973.jpg",
-    "next_retry": "2026-12-01T00:16:52.908697+00:00",
-    "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-863973"
-  },
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZOEp3OEJBX2lLOXdQY1JybVB0S3pnQmQ0bzFoNkpMa3pYZ09ZclhCZ2xSejhnOEhxYjY3MVBUZGxwM2o2bDBmR1hLcmJjOTVNLXY1RkdwdWVpbFVhcWJPNUVaRW1wblQ5QXpRbHlodFFQa3MyUVU1MkNkNNIBgAFBVV95cUxNQkRZRmltVjI2WHoxd1ZYX2JWVFVVVzUtaDEwbndLLVpiVUhrLWNnb3E1S0lrSXl2TDVqeUNXM180THZHa3ZzN21rX3pHVUxvYzRvZnZkbzN6OHZjUjZFTHFTVDQwZUJQZmROSnkwbktmSVRsM2RBNGIwNXpoLXNRUg?oc=5": {
     "attempts": 1,
     "error": null,
@@ -2381,12 +2390,33 @@
     "next_retry": "2026-12-04T13:26:03.984025+00:00",
     "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-864631"
   },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GUXkyRHpPOGUwZFRiTVN6cXRtNXF3MnlwOWxVUnFzV19KRWNiR29pOHJ4cldRLU9SQ0xuTGFFaVlxSnBRdzhsakV4THdTbV9wVVY4Rkh1cmJzYXotR2dfLU4xNWNkLXVHQmtKbVVSVFUycEFOMkNEUXBDSdIBgAFBVV95cUxNRTBlQ003MXNiam81eG9NUVFiWWRJMUJLQ1pRb3l0ZzFqQWdBYkw0cVowZFJ5SEJJMHFMM0RHeE5VdHhZdjJSS0FVc0FzX1ROaExZQ0F4TEZld0k0STRHbEhJb29aUXpVajhuamNGUjR0bVVRSlhPMXlIcHJIdldibg?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://img.topics.smt.news.goo.ne.jp/picture/townnews/m_townnews-866391.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-866391"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vSktVcVRKWFlrczk2WU9Dd3JBQzZfek82a0RnSEg0OHpFS2lEdFpWYV94aDVDd0Y3NFFwU3loY1JhMUh4ZlpoOVlVSDFoRTNCYnQ3NGkzVW1JQTcxbHNjb1RuMVJsSjFyOXZ5Z3dmeXhWczJobjlVOVoxQdIBgAFBVV95cUxQM2xuSkFEVXFma1lwckFNTFBodUM2UHFvR1VlaVpwVWQyd2YxYVhOdWNuX0FlV0d4a3VLZ3pwMFNVTXpDanRmTHB4X1phRHNXVEJkdzh5N0FHZnF6aElrZjRLb1E0eE5leXRQam4xMTJKTDBncEtyUVZUNzNoVk1jLQ?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://img.topics.smt.news.goo.ne.jp/picture/townnews/m_townnews-866353.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-866353"
+  },
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE85a2gydVdVUnZrUlUzMUE5ZENCTjJyUUhvN3pCMjd4ZkN0ZWxMcElubkFPVjNELTdEZ3NjRXdoaExybHdDMmJEQjFSb2RneWRXa2J0TkEweGdSWV9KRF9wNG5JcXVYN25KWmpMUGhzZzl5VFA0TjBaNnM3VdIBgAFBVV95cUxPVkx0Y2pqVjVKbUFPLWdLSFEyNnJQcnV1V29EYVo5Wkk2Nnp1eHJMcDI3R1hnbk9NOTR6d0xKUzFlZkdTRks2TGVyZzd0ek5NYTBUd1hjX2NOZkxWQUNncEQ3dXd0QlZHZFZDc25idnZuXy1mTG5JU2s3blRqZGlWTA?oc=5": {
     "attempts": 1,
     "error": null,
     "image": "https://img.topics.smt.news.goo.ne.jp/picture/townnews/m_townnews-864638.jpg",
     "next_retry": "2026-12-06T17:59:17.845605+00:00",
     "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-864638"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KNmp4NUFGdDVsVnpIUjFmeEVoWm10d0RDMmZFd3JrNXY2aldxRDNETU1ZTkNFcDQ3Q2FhN0VhVm9DLWVxYzVYV0pQbFExSVhRa05uYXBya1pyQjVvcWxQeWhFUkxOZzZZMDRYaWZiVmdEUWREYnZlaWFQONIBgAFBVV95cUxQWERpRXphVVotNnJFWDRWUVZCanduRlAyZkRVWTlrazBWNVVnTVY1LTllejNyejNxdmdwWmRzeDlDdnBDeHV4NkJOZFZzcmgwalpoLXNjOWVDOGdRc04tc3pfTEM0WUhXekdYTmdybzlYY3dXV0JWM0lBNC1KZ0NpUg?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://img.topics.smt.news.goo.ne.jp/picture/townnews/m_townnews-866394.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-866394"
   },
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KbmFpT1pQOXhBNEpjSlNzLTVVeUc3N3BwNk8wQ1YtbUNsbS01emF1QXEwVThHdWNVTTk4a3Z1cElvTjBZNmFnZDNpbUlKdEFFZXUtdDlnT3BVUDIyLXpCNnYxTWFLdFFXUzNWc2M0RHk2OFRtMzhfaEFhMNIBgAFBVV95cUxQYmNMdkp2Sm5nSnpKMHZXR01keDZOYmdGMmNSNnlWWjl6NGV3ZmotT3M0ZTlWZmtyaDlETWtKRDVVMTl5azE1Mm1IZ25oUFQxUjByLVBxdXJDTmZhNzZLbjRlRmN4NnNPQXFMS2JGRzBiYXUwdHlDMVlQT09GMTRSMQ?oc=5": {
     "attempts": 1,
@@ -2440,6 +2470,13 @@
     "error": "ValueError: HTTP 403",
     "next_retry": "2026-12-09T23:22:44.926984+00:00",
     "url": "https://news.nicovideo.jp/watch/nw20077714?news_ref=media274_media274"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNelhNbXpfemo3d2pFQzc3MVA2enBlWFBGTm8xNlZpWjZWZWFnQU82cUxnTE9ZcGtzTnRxeDR3OGdFeUdhRGFPSFF3ZjdVa1psa2VvQ2tvbldfNVFFR1hjUFZsM1JITWpSZC1fWWkwQ3Z4MEkxQ0dVbDV30gF_QVVfeXFMTVVxT1V6c2l3NW40b1YweE9jMXoydDF0aTRjSy1DbWRJMzZ3ODZHaERDbl92WGpCNTF4MTQtbVppSGwwRGctNVlvZWM0OXVrb1ZVME1MQWdSZzhId1Jzc2lWMGRGRGNDUGpsSTAtUlp5LXN2d09WWHRMenlvM0RzVQ?oc=5": {
+    "attempts": 1,
+    "error": null,
+    "image": "https://img.topics.smt.news.goo.ne.jp/picture/minkei/m_minkei-kitami553.jpg",
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://topics.smt.docomo.ne.jp/article/minkei/region/minkei-kitami553"
   },
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KLWt4NFhNNWNSS1hoeGxaaFpfTkgxeUNSRFNfR3BPbFM2eGlleThlR1BKeTByUU9xY0lULS1mc1BCYUxNLXBHSHo3ZXJleUx2RjRPZWtST09ROFBoOHdIUzVmLUVjVnBLUlJDX2RzX0pCemNmUk1tay1SVkt3eTQ?oc=5": {
     "attempts": 1,
@@ -2516,13 +2553,6 @@
     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-04197646-stv-000-1-thumb.jpg?exp=10800",
     "next_retry": "2026-12-12T20:53:20.399795+00:00",
     "url": "https://news.yahoo.co.jp/articles/81c1cbde087a999a22c7211519714aaae9dfdfc9"
-  },
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yQ0tzZnlac1E2dWlqZEZGUnYyRlR4S21ldzJQYzhjcGt2RVJGWlJqQlRpb3RFaDhENnlKS2tBcy04VjhGakxldXg5allsaWlpN1FfVkpjdTliaWlNaWtzYnYtTHpsWFd4bVNILXR1MkhfN3U5dTViZkFXVmJGME0?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00731543-norimono-000-1-view.jpg?exp=10800",
-    "next_retry": "2026-12-01T00:16:52.908697+00:00",
-    "url": "https://news.yahoo.co.jp/articles/14594f90523258243689b31e56e40847eb183942"
   },
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HT2ZRdEYwaWQwZ19OSkYteUpCdkRLNjBiWlZrWDJsejBYRzBFVHV1OTIwaWtFdW9JRW13eENGbk50UHJZd3Ryenl3dFZTX1J0MG5EejFfWW9KNjBrZnFJak96eXdMUXdwUkF5dzdQelRfVXVXMm56ZGx1aHZKcjQ?oc=5": {
     "attempts": 1,
@@ -2746,13 +2776,6 @@
     "image": "https://img.topics.smt.news.goo.ne.jp/picture/diamondrm/m_diamondrm-565555.png",
     "next_retry": "2026-12-03T10:54:03.768421+00:00",
     "url": "https://topics.smt.docomo.ne.jp/article/diamondrm/business/diamondrm-565555"
-  },
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQk5mNHY1M3JKaW9BZlNPZzJJZkNlVmcxSTUteWpTdXRWRkVVVWtOVURsRzhBV083REcxVjBWMEQ0VjRqWm9LSk9FX0d1S25FakVrMHNoQTlwQV9qTDVVTFR6Q3R4cDMtWEZoR3ZnOXRQTGp5QVJ3cUN6ZHBKUmh0T3ZR?oc=5": {
-    "attempts": 2,
-    "error": null,
-    "image": "https://tama-inagi.goguynet.jp/wp-content/uploads/sites/42/2025/07/R0000192.jpeg",
-    "next_retry": "2026-12-03T11:51:51.773633+00:00",
-    "url": "https://tama-inagi.goguynet.jp/2026/11/30/inagi-zippar-ropeway-council-2026/"
   },
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjNGRTdZTWJXNlRRV1RBTXh6RnhYejRmZW9GVUxKVG40cUk2dXRaQW9SdXExWGpsVkNlSEVwZW12TmszMnVTNWxtNHE0NDRwN0FrQWZkYXhjNWVJeGRTNlJjX2JWbGNrM2hUMllPY0lKUFRuc3g2N1FGQkJSWll5Z2xB?oc=5": {
     "attempts": 3,
@@ -2981,13 +3004,6 @@
     "next_retry": "2026-12-10T20:58:56.253255+00:00",
     "url": "https://tama-inagi.goguynet.jp/2026/12/09/keio-seiseki-sakuragaoka-sc-b2f-renewal-2027/"
   },
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTRRRnptbWNaalNEYV9meTh0TlBKUDl2VVlOd2VaNkFZWlN3Q01nZHJHQkxOdEZhQk5rQUpLTGhHa0FfVElHMVJHcmJPZUs2d1h1cHVVajJzYzdsdVk3MzRuS2RmamFaX01Tc2Q3bUQzdjNybEl1QnM3X0h1UTZLRXJkM2FMRUdiQzlPbnhsMTZNQQ?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://tama-inagi.goguynet.jp/wp-content/uploads/sites/42/2026/11/987e5777208d9b42d848bf81f9d7f91b.jpeg",
-    "next_retry": "2026-11-30T08:50:18.313915+00:00",
-    "url": "https://tama-inagi.goguynet.jp/2026/11/29/gongcha-keio-seiseki-sakuragaoka-sc-open-2027/"
-  },
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXh2Wi1JSjFiVXVVU3JEbm9idDFoUU5iMkFJY21YVVZSQ0VtelJOMUpFcTdMYUNjNXVnNm1aekNnVUNVZjM1cDU0VVhoRnR0bEw1eVZRTDh1SURoeDRJTkcwRFJhZFM5VEVqYU9JYkNqeHU3NEFud1JPOFdwb2tqNGxuUkY5S0VLOER3QWh3NmN6aE3SAYYBQVVfeXFMTlZXYldsTThVcUZfM1drV1RPVWxudjBfMnJtNGd2a1JmUEtCQ0t4d216LVNwN2R6aUpIWGlnaGFjaWExN3R5QXk0NnVPdmFvUERXLTBrR0tKLUVxb0tSMzNfb3JGZEoyNXNJZ2wydXJrR09YdVV1MmJENW9heTB5cGoyRDNRQmc?oc=5": {
     "attempts": 1,
     "error": null,
@@ -3001,13 +3017,6 @@
     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/tetsudonoruzo/02773712/title-1795582430615.jpeg?exp=10800",
     "next_retry": "2026-12-07T00:05:27.119564+00:00",
     "url": "https://news.yahoo.co.jp/expert/articles/8de0c65f6dc4af2806fab08484b13809dd24588b/comments"
-  },
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWp0cFl5dmZORHU0dk8xd3RXaWpPRHlNYlZpRFRobks5SV93aTJZQjN6ckd3SUlHcU1Oekt2MVA4SGsySTZJSjJRcFV5QmVhMEhCeG9ERFlzaklGRmZDUzU3VVlKUmMwY0IwMllNT3d3ZWZ4OVdsTFNobmxaUy1zc3FFU0V2TnhWdWczdkxiVTVzOHNl0gGHAUFVX3lxTFBCYjZkeHFrSGZIV2Y5U1Q3WG4zTHgybnNBMmh2N1NDY2JQSWlNdk1sZS04T2dSaEdDUnE0ZjdEQTFrRGdlaDFhYU02TFRsVE00d043RTAzZFlKdU1SQ2Y2bnBoVTVsRVpDbkJxSG5acXNKUUtkTTRJck9YOTJHZ1JDREZVQVViRQ?oc=5": {
-    "attempts": 1,
-    "error": null,
-    "image": "https://img.topics.smt.news.goo.ne.jp/picture/trafficnews/m_trafficnews-731543.jpg",
-    "next_retry": "2026-12-01T08:40:25.176244+00:00",
-    "url": "https://topics.smt.docomo.ne.jp/article/trafficnews/trend/trafficnews-731543?fm=latestnews"
   },
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEctZnVCMUFPT0hpaC1Ka0VsRW5Mem1lUjlMYmFnV2tuMGNFTldSMFNEM3BXU2Q0OVI5TE5HSlJkY25NakkybzFoYnlYSjNvQnA0MWd2bW1XZUdfajg5OEtCZHZuTFF5WjZ6endMX3JWak4wVnZfS1ZMNjZORFR3N2t0VG9sRHY5bFVGWWRTczJJbmN2VjdZ?oc=5": {
     "attempts": 1,
@@ -3024,10 +3033,16 @@
     "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVD83TFFVD8IIPE006M"
   },
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXZEeG9pbFlNbTJfdU5mYy1LTHJiS1M1eG1kcWFNUG5ZSVpTS0xwLV9MbERtMi12eEJsS3A2OV9ZZjJQSmRTRVM5NE1BaHUwbHEyNWNUYlR4R0RXRDBKS0owN0RqZmNSNHpLZXdrS09reWNOQjhVYWFpTjRFeGVPa2FabDF2TndydFhONnhaLUNIUDVpS2IxSg?oc=5": {
+    "attempts": 2,
+    "error": "ValueError: HTTP 403",
+    "next_retry": "2026-12-19T02:25:47.555292+00:00",
+    "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim1002/3798339/show.html?uiaid=htq1ufaysm"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalNEdkttclBhUlhhNEIxRXdMak10YXhubWJONnpFVEpZdkZJakU5VS1wUUtDVW43ZEZqVG5OZzVmUzF6SFUxQW5PVkZvc01FRlVxbGdNd01DNEJXMFRiVS12Y3pKQXRZdEtMRlF1VXJYdGZEZXFnVFhFSDdtYW5Wa25qblQ3MlFicTBjVl9Vc0trdEphcG9iUA?oc=5": {
     "attempts": 1,
     "error": "ValueError: HTTP 403",
-    "next_retry": "2026-12-17T01:11:48.464450+00:00",
-    "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim1002/3798339/show.html?uiaid=htq1ufaysm"
+    "next_retry": "2026-12-18T02:25:47.555292+00:00",
+    "url": "https://www.rakumachi.jp/syuuekibukken/kanto/tokyo/dim1001/3799290/show.html?uiaid=afiflkc7ad"
   },
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnE5VUZQRjBJU1l5MDZobzZXQVRTMTJKYndvZThvTlVJMUNrQm5HcEc5WUctQlBNUU9aellDYUg4Y3ZHREd6dC01VzAyUjZYYzZJdy1hLTFtMjBEcWFGUnU4TUJRWHRnR1RVTUFkVElfWnQxVVVXWmdGWHVkWnh0WWlPSTA1ZFh1Y1FBbHRJdDdqLXNhMDlFSmpR?oc=5": {
     "attempts": 1,
